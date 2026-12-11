@@ -454,7 +454,9 @@ const dirty=new Set();let flushT=null,metaDirty=false;
 /* gộp tiến độ từ nơi khác (tab khác, thiết bị khác) thay vì ghi đè */
 /* bài đã gộp: mã bài cũ -> bài mới, để tiến độ cũ không mất */
 const LALIAS={'qz17-s05':'qz17-s01','qz17-s03':'qz17-s02','qz17-s09':'qz17-s10','qz17-s11':'qz17-s10','qz17-s16':'qz17-s15','qz17-s12':'qz17-s13'};
-const reK=k=>{const i=k.indexOf('|'),t=i>0&&LALIAS[k.slice(0,i)];return t?t+k.slice(i):k};
+/* sb/sth đã đổi thành someone/something, sb's thành one's: đổi theo trong khóa tiến độ cũ */
+const nW=s=>s.replace(/\b([Ss])b([’'])s\b/g,(m,c,q)=>(c==='S'?'O':'o')+'ne'+q+'s').replace(/\b([Ss])th\b/g,(m,c)=>c+'omething').replace(/\b([Ss])b\b/g,(m,c)=>c+'omeone');
+const reK=k=>{const i=k.indexOf('|');if(i<0)return k;const t=LALIAS[k.slice(0,i)];return(t||k.slice(0,i))+'|'+nW(k.slice(i+1))};
 function mergeWord(k,x0){if(!x0||typeof x0!=='object')return false;const k2=reK(k);if(k2!==k){const ch=mergeWord(k2,x0);if(ch)dirty.add(k2.slice(0,k2.indexOf('|')));return ch}const x=migrate({...x0}),cur=P[k];if(!cur){P[k]=x;return true}
  let ch=false;if((x.t||0)>(cur.t||0)||(cur.b==null&&x.b!=null)){for(const f of['b','due','t','s','x','n','cls','k'])if(x[f]!==undefined&&cur[f]!==x[f]){cur[f]=x[f];ch=true}}
  if(x.ed&&(x.et||0)>(cur.et||0)){cur.ed=x.ed;cur.et=x.et;ch=true}
