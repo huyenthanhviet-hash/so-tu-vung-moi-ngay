@@ -452,7 +452,10 @@ try{const s=JSON.parse(localStorage.getItem(LKEY))||{};P=s.P||{};DAYS=s.D||{};CK
  const old=JSON.parse(localStorage.getItem('b20-arts-v1')||'null');if(old&&!s.P){for(const[w,v]of Object.entries(old))P['b20|'+w]=v}}catch(e){}
 const dirty=new Set();let flushT=null,metaDirty=false;
 /* gộp tiến độ từ nơi khác (tab khác, thiết bị khác) thay vì ghi đè */
-function mergeWord(k,x0){if(!x0||typeof x0!=='object')return false;const x=migrate({...x0}),cur=P[k];if(!cur){P[k]=x;return true}
+/* bài đã gộp: mã bài cũ -> bài mới, để tiến độ cũ không mất */
+const LALIAS={'qz17-s05':'qz17-s01','qz17-s03':'qz17-s02','qz17-s09':'qz17-s10','qz17-s11':'qz17-s10','qz17-s16':'qz17-s15','qz17-s12':'qz17-s13'};
+const reK=k=>{const i=k.indexOf('|'),t=i>0&&LALIAS[k.slice(0,i)];return t?t+k.slice(i):k};
+function mergeWord(k,x0){if(!x0||typeof x0!=='object')return false;const k2=reK(k);if(k2!==k){const ch=mergeWord(k2,x0);if(ch)dirty.add(k2.slice(0,k2.indexOf('|')));return ch}const x=migrate({...x0}),cur=P[k];if(!cur){P[k]=x;return true}
  let ch=false;if((x.t||0)>(cur.t||0)||(cur.b==null&&x.b!=null)){for(const f of['b','due','t','s','x','n','cls','k'])if(x[f]!==undefined&&cur[f]!==x[f]){cur[f]=x[f];ch=true}}
  if(x.ed&&(x.et||0)>(cur.et||0)){cur.ed=x.ed;cur.et=x.et;ch=true}
  if((x.stt||0)>(cur.stt||0)){cur.st=x.st;cur.stt=x.stt;ch=true}
@@ -462,6 +465,7 @@ function mergeWord(k,x0){if(!x0||typeof x0!=='object')return false;const x=migra
  return ch}
 function mergeCk(lid,rc){if(!rc||typeof rc!=='object')return;const lc=CK[lid]||(CK[lid]={});for(const[a,x]of Object.entries(rc)){if(!x||typeof x!=='object')continue;const y=lc[a];const rr=Array.isArray(x.r)?x.r.filter(i=>Number.isInteger(i)&&i>=0&&i<50):null;if(!y||(x.at||0)>(y.at||0)){lc[a]={n:+x.n||0,done:!!x.done,last:String(x.last||''),at:+x.at||0};if(y&&Array.isArray(y.r))lc[a].r=y.r}if(rr){const z=lc[a];z.r=[...new Set([...(Array.isArray(z.r)?z.r:[]),...rr])].sort((p,q)=>p-q)}}}
 function mergeStore(o){let ch=false;if(!o||typeof o!=='object')return false;for(const[k,x]of Object.entries(o.P||{}))if(mergeWord(k,x))ch=true;for(const[lid,c]of Object.entries(o.CK||{}))mergeCk(lid,c);for(const[d,n]of Object.entries(o.D||{}))if((+n||0)>(DAYS[d]||0)){DAYS[d]=+n;ch=true}return ch}
+for(const k of Object.keys(P)){if(reK(k)!==k){const x=P[k];delete P[k];mergeWord(k,x)}}
 function saveLocal(){try{try{mergeStore(JSON.parse(localStorage.getItem(LKEY)||'null'))}catch(e){}localStorage.setItem(LKEY,JSON.stringify({P,D:DAYS,CK,F,A,FV:2}))}catch(e){}}
 let liveT=null;const liveRefresh=()=>{clearTimeout(liveT);liveT=setTimeout(()=>{try{partition();meter();pbarRender();remind();if(mode==='bai-hoc'&&!UP)homeRender();sideRender()}catch(e){}},300)};
 addEventListener('storage',e=>{if(e.key!==LKEY||!e.newValue)return;try{if(mergeStore(JSON.parse(e.newValue)))liveRefresh()}catch(err){}});

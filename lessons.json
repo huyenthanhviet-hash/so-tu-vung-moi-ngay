@@ -4268,22 +4268,11 @@
 "pack": "packs/qz10.json"
 },
 {
-"id": "w2-wealth",
-"title": "Wealth, health and happiness",
-"date": "2026-12-09",
-"book": "IELTS Writing Task 2",
-"n": 56,
-"file": "lessons/w2-wealth.json",
-"reading": true,
-"nr": 2,
-"rk": "Writing",
-"rkl": "Học qua Writing"
-},
-{
 "id": "w2-technology",
 "title": "Teenagers and technology in learning",
 "date": "2026-12-09",
 "book": "IELTS Writing Task 2",
+"grp": "Giáo dục",
 "n": 34,
 "file": "lessons/w2-technology.json",
 "reading": true,
@@ -4292,10 +4281,38 @@
 "rkl": "Học qua Writing"
 },
 {
+"id": "qz17-s13",
+"title": "Topic Education – từ vựng chủ đề giáo dục (Fighter)",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Giáo dục",
+"n": 235,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s06",
+"title": "Học đại học hay đi làm sau cấp 3 (Fighter)",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Giáo dục",
+"n": 49,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s01",
+"title": "Financial literacy – giáo dục tài chính (Huy Forum)",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Giáo dục",
+"n": 122,
+"pack": "packs/qz17.json"
+},
+{
 "id": "w2-recruitment",
 "title": "Recruitment: innovation vs. teamwork",
 "date": "2026-12-09",
 "book": "IELTS Writing Task 2",
+"grp": "Việc làm & doanh nghiệp",
 "n": 37,
 "file": "lessons/w2-recruitment.json",
 "reading": true,
@@ -4304,10 +4321,87 @@
 "rkl": "Học qua Writing"
 },
 {
+"id": "qz17-s15",
+"title": "Lương là yếu tố quan trọng nhất khi chọn nghề",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Việc làm & doanh nghiệp",
+"n": 110,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s10",
+"title": "Ưu tiên hàng đầu của doanh nghiệp là kiếm tiền (Fighter)",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Việc làm & doanh nghiệp",
+"n": 203,
+"pack": "packs/qz17.json"
+},
+{
+"id": "w2-wealth",
+"title": "Wealth, health and happiness",
+"date": "2026-12-09",
+"book": "IELTS Writing Task 2",
+"grp": "Xã hội & đời sống",
+"n": 78,
+"file": "lessons/w2-wealth.json",
+"reading": true,
+"nr": 3,
+"rk": "Writing",
+"rkl": "Học qua Writing"
+},
+{
+"id": "qz17-s02",
+"title": "Stay-at-home fathers – bố ở nhà nội trợ (Huy Forum)",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Xã hội & đời sống",
+"n": 107,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s07",
+"title": "Sức mạnh truyền thông (Camb Vocab 19)",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Xã hội & đời sống",
+"n": 162,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s14",
+"title": "Globalisation – toàn cầu hóa",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Xã hội & đời sống",
+"n": 23,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s20",
+"title": "Spoken Communication and Written Communication",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Xã hội & đời sống",
+"n": 50,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s17",
+"title": "Chất lượng cuộc sống ở đô thị xấu đi",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"grp": "Xã hội & đời sống",
+"n": 5,
+"pack": "packs/qz17.json"
+},
+{
 "id": "w2-intelligent-life",
 "title": "Contacting intelligent life in space",
 "date": "2026-12-09",
 "book": "IELTS Writing Task 2",
+"grp": "Khoa học & công nghệ",
 "n": 35,
 "file": "lessons/w2-intelligent-life.json",
 "reading": true,
@@ -4316,163 +4410,39 @@
 "rkl": "Học qua Writing"
 },
 {
-"id": "qz17-s01",
-"title": "TỪ VỰNG CÁCH 2 - FINANCIAL LITERACY (WRI TASK 2 - HUY FORUM)",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 61,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s02",
-"title": "STAY-AT-HOME FATHERS (WRI TASK 2 - HUY FORUM) - VERSION 2 (ADVANCED)",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 58,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s03",
-"title": "STAY-AT-HOME FATHERS (WRI TASK 2 - HUY FORUM) - VERSION 1",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 49,
-"pack": "packs/qz17.json"
-},
-{
 "id": "qz17-s04",
-"title": "ADVANCES IN TECHNOLOGY CAN WIDEN THE GAP BETWEEN THE RICH AND THE POOR (WRI TASK 2 - HUY FORUM)",
+"title": "Advances in technology widen the gap between rich and poor (Huy Forum)",
 "date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
+"book": "IELTS Writing Task 2",
+"grp": "Khoa học & công nghệ",
 "n": 73,
 "pack": "packs/qz17.json"
 },
 {
-"id": "qz17-s05",
-"title": "FINANCIAL EDUCATION & FINANCIAL LITERACY (Writing Task 2 - Huy Forum) - CÁCH 1+2",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 61,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s06",
-"title": "HỌC ĐẠI HỌC HAY ĐI LÀM SAU CẤP 3 (FIGHTER) - WRITING TASK 2",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 49,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s07",
-"title": "SỨC MẠNH TRUYỀN THÔNG (WRITING TASK 2 - CAMB VOCAB 19) - HM",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 162,
-"pack": "packs/qz17.json"
-},
-{
 "id": "qz17-s08",
-"title": "ROBOT XUẤT HIỆN (WRITING TASK 2 - FIGHTER)",
+"title": "Robot xuất hiện (Fighter)",
 "date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
+"book": "IELTS Writing Task 2",
+"grp": "Khoa học & công nghệ",
 "n": 72,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s09",
-"title": "ƯU TIÊN HÀNG ĐẦU CỦA DOANH NGHIỆP LÀ KIẾM TIỀN (WRITING TASK 2 - FIGHTER) - CÁCH VIẾT 2",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 60,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s10",
-"title": "ƯU TIÊN HÀNG ĐẦU CỦA DOANH NGHIỆP LÀ KIẾM TIỀN - WRITING TASK 2 (FIGHTER)",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 79,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s11",
-"title": "ƯU TIÊN HÀNG ĐẦU CỦA DOANH NGHIỆP LÀ TIỀN + LƯƠNG QUAN TRỌNG NHẤT (WRITING TASK 2 - FIGHTER) - Phần 1",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 64,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s12",
-"title": "CHỦ ĐỀ EDUCATION (PHẦN 2) - WRITING TASK 2",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 55,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s13",
-"title": "TOPIC EDUCATION (WRITING TASK 2) - FIGHTER",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 180,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s14",
-"title": "WRITING TASK 2.HUYỀN (GLOBALISATION/GLOBALIZATION)",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 23,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s15",
-"title": "LƯƠNG LÀ YẾU TỐ QUAN TRỌNG NHẤT KHI QUYẾT ĐỊNH NGHỀ NGHIỆP (bản Final)",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 47,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s16",
-"title": "Lương là yếu tố quan trọng nhất khi quyết định nghề nghiệp",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 63,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s17",
-"title": "Chất lượng cuộc sống ở đô thị xấu đi",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 5,
-"pack": "packs/qz17.json"
-},
-{
-"id": "qz17-s18",
-"title": "Water Pollution (Writing Task 2 - Huy Forum)",
-"date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 55,
 "pack": "packs/qz17.json"
 },
 {
 "id": "qz17-s19",
 "title": "The most important aim of science",
 "date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
+"book": "IELTS Writing Task 2",
+"grp": "Khoa học & công nghệ",
 "n": 50,
 "pack": "packs/qz17.json"
 },
 {
-"id": "qz17-s20",
-"title": "Spoken Communication and Written Communication",
+"id": "qz17-s18",
+"title": "Water pollution (Huy Forum)",
 "date": "2026-12-11",
-"book": "TỪ MỚI TRONG WRITING TASK 2",
-"n": 50,
+"book": "IELTS Writing Task 2",
+"grp": "Môi trường",
+"n": 55,
 "pack": "packs/qz17.json"
 },
 {
