@@ -1,0 +1,4574 @@
+[
+{
+"id": "qz04-s01",
+"title": "LISTENING CAMBRIDGE IELTS 21 - TEST 1",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 21",
+"n": 35,
+"pack": "packs/qz04.json"
+},
+{
+"id": "qz07-s01",
+"title": "CAMBRIDGE IELTS 21 - TEST 1 (LISTENING)",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 21",
+"n": 16,
+"pack": "packs/qz07.json"
+},
+{
+"id": "ielts20-t1-p1",
+"title": "Passage 1 · The kākāpō",
+"date": "2026-12-07",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"n": 76,
+"file": "lessons/ielts20-t1-p1.json",
+"reading": true,
+"nr": 1,
+"grp": "Reading Test 1"
+},
+{
+"id": "ielts20-t1-p2",
+"title": "Passage 2 · Reintroducing elms to Britain",
+"date": "2026-12-07",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"n": 120,
+"file": "lessons/ielts20-t1-p2.json",
+"reading": true,
+"nr": 1,
+"grp": "Reading Test 1"
+},
+{
+"id": "ielts20-t1-p3",
+"title": "Passage 3 · How stress affects our judgment",
+"date": "2026-12-07",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"n": 117,
+"file": "lessons/ielts20-t1-p3.json",
+"reading": true,
+"nr": 1,
+"grp": "Reading Test 1"
+},
+{
+"id": "ielts20-t2-p1",
+"title": "Passage 1 · Manatees",
+"date": "2026-12-08",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"grp": "Reading Test 2",
+"n": 108,
+"file": "lessons/ielts20-t2-p1.json",
+"reading": true,
+"nr": 1
+},
+{
+"id": "ielts20-t2-p2",
+"title": "Passage 2 · Procrastination",
+"date": "2026-12-08",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"grp": "Reading Test 2",
+"n": 179,
+"file": "lessons/ielts20-t2-p2.json",
+"reading": true,
+"nr": 1
+},
+{
+"id": "ielts20-t2-p3",
+"title": "Passage 3 · Invasion of the Robot Umpires",
+"date": "2026-12-08",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"grp": "Reading Test 2",
+"n": 207,
+"file": "lessons/ielts20-t2-p3.json",
+"reading": true,
+"nr": 1
+},
+{
+"id": "ielts20-l1-p2",
+"title": "Part 2 · Edelman Pottery",
+"date": "2026-12-08",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"grp": "Listening Test 1",
+"n": 70,
+"file": "lessons/ielts20-l1-p2.json"
+},
+{
+"id": "ielts20-l1-p3",
+"title": "Part 3 · Loneliness",
+"date": "2026-12-08",
+"book": "CAMBRIDGE IELTS ACADEMIC 20",
+"grp": "Listening Test 1",
+"n": 73,
+"file": "lessons/ielts20-l1-p3.json"
+},
+{
+"id": "qz23-s01",
+"title": "Cambridge Ielts 14 - Test 3",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 14",
+"n": 134,
+"pack": "packs/qz23.json"
+},
+{
+"id": "qz23-s02",
+"title": "Cambridge Ielts 14 - Test 2",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 14",
+"n": 158,
+"pack": "packs/qz23.json"
+},
+{
+"id": "qz23-s03",
+"title": "Cambridge Ielts 14 - Test 1",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 14",
+"n": 109,
+"pack": "packs/qz23.json"
+},
+{
+"id": "qz24-s01",
+"title": "Cambridge Ielts 13 - Test 4",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 13",
+"n": 149,
+"pack": "packs/qz24.json"
+},
+{
+"id": "qz24-s02",
+"title": "Cambridge Ielts 13 - Test 3",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 13",
+"n": 134,
+"pack": "packs/qz24.json"
+},
+{
+"id": "qz24-s03",
+"title": "Cambridge Ielts 13 - Test 2",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 13",
+"n": 151,
+"pack": "packs/qz24.json"
+},
+{
+"id": "qz24-s04",
+"title": "Cambridge Ielts 13 - Test 1",
+"date": "2026-12-11",
+"book": "CAMBRIDGE IELTS ACADEMIC 13",
+"n": 162,
+"pack": "packs/qz24.json"
+},
+{
+"id": "b20",
+"title": "Bài 20 · The Arts",
+"date": "2026-12-06",
+"n": 258,
+"file": "lessons/b20.json",
+"book": "Cambridge Vocabulary for IELTS",
+"reading": true,
+"nr": 4
+},
+{
+"id": "qz22-s01",
+"title": "CAMBRIDGE VOCAB 20 - THE ARTS",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 16,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s02",
+"title": "CAMB VOCAB UNIT 19 - THE MEDIA",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 121,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s03",
+"title": "Bài 18 - The Law (Crime - Punishment). Camb Vocab",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 163,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s04",
+"title": "BÀI 17. EMPLOYMENT, MANAGEMENT AND MARKETING - CAMB VOCAB",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 159,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s05",
+"title": "UNIT 16 - THE ENERGY CRISIS - CAMBRIDGE VOCABULARY FOR IELTS",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 141,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s06",
+"title": "UNIT 15. THE GREEN REVOLUTION",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 157,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s07",
+"title": "UNIT 14 (Cambridge Vocabulary For Ielts)",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 122,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s08",
+"title": "Cambridge Vocabulary - UNIT 23",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 40,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s09",
+"title": "UNIT 13 GLOBALISATION (CAMBRIDGE VOCABULARY)",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 76,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s10",
+"title": "Bài 12 (Information, Technology) - Cambridge Vocab",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 76,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s11",
+"title": "UNIT 11 (CAMBRIDGE IELTS) - DESIGN AND INNOVATION",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 276,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s12",
+"title": "Unit 10: Reaching for the Skies",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 149,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s13",
+"title": "Unit 9 - The Natural World",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 230,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s14",
+"title": "Bài 8. Through the ages",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 137,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s15",
+"title": "Bài 7 On the move",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 111,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s16",
+"title": "Bài 6 Effective Communication",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 114,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s17",
+"title": "Bài 5 Student Life",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 101,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s18",
+"title": "Bài 4. Lifestyles",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 145,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s19",
+"title": "Bài 3. Keeping fit",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 95,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s20",
+"title": "Bài 2.Mental Physical Development",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 64,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz22-s21",
+"title": "Bài 1 - Growing Up",
+"date": "2026-12-11",
+"book": "Cambridge Vocabulary for IELTS",
+"n": 140,
+"pack": "packs/qz22.json"
+},
+{
+"id": "qz21-s01",
+"title": "Bài 7: Danh từ đếm được và không đếm được",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 144,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz21-s02",
+"title": "Bài 6 - Future 2",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 46,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz21-s03",
+"title": "Unit 5 - Tương lai 1",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 82,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz21-s04",
+"title": "Bài 4 Quá khứ hoàn thành và Quá khứ hoàn thành tiếp diễn",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 80,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz21-s05",
+"title": "Bài 3. Hiện tại hoàn thành và Hiện tại hoàn thành tiếp diễn",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 87,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz21-s06",
+"title": "Quá khứ đơn và quá khứ tiếp diễn",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 92,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz21-s07",
+"title": "Unit 1 - Thì hiện tại đơn và hiện tại tiếp diễn",
+"date": "2026-12-11",
+"book": "Cambridge Grammar for IELTS",
+"n": 50,
+"pack": "packs/qz21.json"
+},
+{
+"id": "qz26-s01",
+"title": "The Transatlantic Cable",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 18,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s02",
+"title": "The invention of Variable-Pitch Propellers",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 13,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s03",
+"title": "Lightbulb",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 18,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s04",
+"title": "The Homeschooling Option",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 16,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s05",
+"title": "Educating the Gifted",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 14,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s06",
+"title": "Learning Styles",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 8,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s07",
+"title": "Wheelchair",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 20,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s08",
+"title": "Women Science",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 18,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s09",
+"title": "Social Networking",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 17,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s10",
+"title": "Global Outsourcing",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 13,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s11",
+"title": "Brand Loyalty",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 23,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s12",
+"title": "What makes a small business successfull?",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 22,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s13",
+"title": "Learning Vacations",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 14,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s14",
+"title": "What is Ecotourism?",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 14,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s15",
+"title": "Hiking the Inca Trail",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 24,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s16",
+"title": "Nurse Migration",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 12,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s17",
+"title": "How Drugs are studied?",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 23,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz26-s18",
+"title": "Aerobic Exercise and Brain Health",
+"date": "2026-12-11",
+"book": "Essential Words for IELTS",
+"n": 22,
+"pack": "packs/qz26.json"
+},
+{
+"id": "qz14-s01",
+"title": "300 TỪ VỰNG HỌC THUẬT IELTS - HUY FORUM",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 120,
+"pack": "packs/qz14.json",
+"grp": "300 từ vựng học thuật"
+},
+{
+"id": "qz06-s01",
+"title": "TỪ VỰNG TOPIC 25: SPORT & ACTIVE LIFESTYLE - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 155,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s02",
+"title": "TỪ VỰNG TOPIC 24: POPULATION & MIGRATION - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 184,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s03",
+"title": "TỪ VỰNG TOPIC 23: FINANCE & HOUSEHOLD - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 174,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s04",
+"title": "TỪ VỰNG TOPIC 22: OCEAN & WATER - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 184,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s05",
+"title": "TỪ VỰNG TOPIC 21: WORK & ENVIRONMENT - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 154,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s06",
+"title": "TỪ VỰNG TOPIC 20: TRANSPORT & MOBILITY - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 163,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s07",
+"title": "TỪ VỰNG TOPIC 19: TOURISM & TRAVEL - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 152,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s08",
+"title": "TỪ VỰNG TOPIC 18: TECHNOLOGY & DIGITAL LIFE - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 158,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s09",
+"title": "TỪ VỰNG TOPIC 17: SCIENCE & RESEARCH - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 161,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s10",
+"title": "TỪ VỰNG TOPIC 16: MEDIA & ADVERTISING - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 164,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s11",
+"title": "TỪ VỰNG TOPIC 15: LANGUAGE & COMMUNICATION - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 149,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s12",
+"title": "TỪ VỰNG TOPIC 14: HOUSING & COMMUNITIES - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 176,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s13",
+"title": "TỪ VỰNG TOPIC 13: HEALTH & WELL-BEING- HUY FORUM - (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 141,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s14",
+"title": "TỪ VỰNG TOPIC 12: GOVERNMENT & POLICY - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 171,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s15",
+"title": "TỪ VỰNG TOPIC 11: GLOBALISATION & TRADE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 180,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s16",
+"title": "TỪ VỰNG TOPIC 10: FOOD & AGRICULTURE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 143,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s17",
+"title": "TỪ VỰNG TOPIC 9: FAMILY & CHILDREN - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 144,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s18",
+"title": "TỪ VỰNG TOPIC 8: EQUALITY & SOCIAL CHANGE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 177,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s19",
+"title": "TỪ VỰNG TOPIC 6: ENERGY & RESOURCES - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 181,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s20",
+"title": "TỪ VỰNG TOPIC 7: ENVIRONMENT & CLIMATE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 156,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s21",
+"title": "TỪ VỰNG TOPIC 5: EDUCATION & LEARNING - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 145,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s22",
+"title": "TỪ VỰNG TOPIC 4: ECONOMY & CONSUMERISM - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 163,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s23",
+"title": "TỪ VỰNG TOPIC 3: CULTURE & HERITAGE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 150,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s24",
+"title": "TỪ VỰNG TOPIC 1: CITIES & URBAN LIFE (HUY FORUM) - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 166,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s25",
+"title": "TỪ VỰNG TOPIC 2: CRIME & JUSTICE - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 163,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz03-s01",
+"title": "THE CREATION OF LASTING MEMORIES (ĐỌC HIỂU - HUY FORUM CẤP TỐC)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 117,
+"pack": "packs/qz03.json",
+"grp": "Đọc hiểu cấp tốc"
+},
+{
+"id": "qz03-s02",
+"title": "SHOULD WE STOP EATING & THE LEGEND OF TEA (ĐỌC HIỂU HUY FORUM CẤP TỐC)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 209,
+"pack": "packs/qz03.json",
+"grp": "Đọc hiểu cấp tốc"
+},
+{
+"id": "qz03-s03",
+"title": "Myths about public speakings",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 162,
+"pack": "packs/qz03.json",
+"grp": "Đọc hiểu cấp tốc"
+},
+{
+"id": "qz03-s04",
+"title": "Hazardous compound helps to preserve crumbling books (Huy Forum cấp tốc - Reading Mạnh) 20.11.2026",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 138,
+"pack": "packs/qz03.json",
+"grp": "Đọc hiểu cấp tốc"
+},
+{
+"id": "qz03-s05",
+"title": "ĐỌC HIỂU ASPIRIN - HUY FORUM (16.11.2026)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 162,
+"pack": "packs/qz03.json",
+"grp": "Đọc hiểu cấp tốc"
+},
+{
+"id": "qz02-s01",
+"title": "LISTENING HUY FORUM CẤP TỐC (18.11.2026)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 176,
+"pack": "packs/qz02.json",
+"grp": "Listening cấp tốc"
+},
+{
+"id": "qz05-s01",
+"title": "DESCRIBE A USEFUL APP (SPEAKING PART 2) _ HUYỀN - HUY FORUM CẤP TỐC",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 48,
+"pack": "packs/qz05.json",
+"grp": "Speaking cấp tốc"
+},
+{
+"id": "qz05-s02",
+"title": "DESCRIBE A TYPE OF WEATHER YOU LIKE (SPEAKING PART 2 - HUY FORUm)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 79,
+"pack": "packs/qz05.json",
+"grp": "Speaking cấp tốc"
+},
+{
+"id": "qz05-s03",
+"title": "SPEAKING PART 2 - DESCRIBE A TIME WHEN YOU CHANGED AN IMPORTANT OPINION - HUY FORUM CẤP TỐC 21.11.2026",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 44,
+"pack": "packs/qz05.json",
+"grp": "Speaking cấp tốc"
+},
+{
+"id": "qz05-s04",
+"title": "Describe what you would do if you were given a day off",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 45,
+"pack": "packs/qz05.json",
+"grp": "Speaking cấp tốc"
+},
+{
+"id": "qz05-s05",
+"title": "SPEAKING DO YOU FEEL TIRED - 15.11.2026 HUY FORUM",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 73,
+"pack": "packs/qz05.json",
+"grp": "Speaking cấp tốc"
+},
+{
+"id": "viu-u01",
+"title": "Unit 01 · Learning vocabulary",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u02",
+"title": "Unit 02 · Keeping a vocabulary notebook",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u03",
+"title": "Unit 03 · Using a dictionary",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u04",
+"title": "Unit 04 · English language words",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u05",
+"title": "Unit 05 · Country, nationality and language",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u06",
+"title": "Unit 06 · The physical world",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u07",
+"title": "Unit 07 · Weather",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u08",
+"title": "Unit 08 · Animals and insects",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u09",
+"title": "Unit 09 · The body and movement",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u10",
+"title": "Unit 10 · Describing appearance",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 1–10"
+},
+{
+"id": "viu-u11",
+"title": "Unit 11 · Describing character",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u12",
+"title": "Unit 12 · Feelings",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u13",
+"title": "Unit 13 · Family and friends",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u14",
+"title": "Unit 14 · Growing up",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u15",
+"title": "Unit 15 · Romance, marriage and divorce",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u16",
+"title": "Unit 16 · Daily routines",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u17",
+"title": "Unit 17 · The place where you live",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u18",
+"title": "Unit 18 · Around the home",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u19",
+"title": "Unit 19 · Money",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u20",
+"title": "Unit 20 · Health",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 11–20"
+},
+{
+"id": "viu-u21",
+"title": "Unit 21 · Clothes",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u22",
+"title": "Unit 22 · Fashion and buying clothes",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u23",
+"title": "Unit 23 · Shopping",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u24",
+"title": "Unit 24 · Food",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u25",
+"title": "Unit 25 · Cooking",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u26",
+"title": "Unit 26 · City life",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u27",
+"title": "Unit 27 · Life in the country",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u28",
+"title": "Unit 28 · Transport",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u29",
+"title": "Unit 29 · On the road",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u30",
+"title": "Unit 30 · Notices and warnings",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 21–30"
+},
+{
+"id": "viu-u31",
+"title": "Unit 31 · Classroom language",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u32",
+"title": "Unit 32 · School education",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u33",
+"title": "Unit 33 · Studying English and taking exams",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u34",
+"title": "Unit 34 · University education",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u35",
+"title": "Unit 35 · Jobs",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u36",
+"title": "Unit 36 · Talking about your work",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u37",
+"title": "Unit 37 · Making a career",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u38",
+"title": "Unit 38 · Working in an office",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u39",
+"title": "Unit 39 · Running a company",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u40",
+"title": "Unit 40 · Business and finance",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 31–40"
+},
+{
+"id": "viu-u41",
+"title": "Unit 41 · Sport and leisure",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u42",
+"title": "Unit 42 · Competitive sport",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u43",
+"title": "Unit 43 · Books and films",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u44",
+"title": "Unit 44 · Music",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u45",
+"title": "Unit 45 · Special events",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u46",
+"title": "Unit 46 · Travel bookings",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u47",
+"title": "Unit 47 · Air travel",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u48",
+"title": "Unit 48 · Hotels and restaurants",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u49",
+"title": "Unit 49 · Cafés",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u50",
+"title": "Unit 50 · Sightseeing holidays",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 41–50"
+},
+{
+"id": "viu-u51",
+"title": "Unit 51 · Holidays by the sea",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u52",
+"title": "Unit 52 · Newspapers and television",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u53",
+"title": "Unit 53 · Phoning and texting",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u54",
+"title": "Unit 54 · Computers",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u55",
+"title": "Unit 55 · Email and the Internet",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u56",
+"title": "Unit 56 · Crime",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u57",
+"title": "Unit 57 · Politics",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u58",
+"title": "Unit 58 · Climate change",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u59",
+"title": "Unit 59 · War and violence",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u60",
+"title": "Unit 60 · Time",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 51–60"
+},
+{
+"id": "viu-u61",
+"title": "Unit 61 · Numbers",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u62",
+"title": "Unit 62 · Distance, dimensions and size",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u63",
+"title": "Unit 63 · Objects, materials, shapes and color",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u64",
+"title": "Unit 64 · Containers and quantities",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u65",
+"title": "Unit 65 · Apologies, excuses and thanks",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u66",
+"title": "Unit 66 · Requests, permission and suggestions",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u67",
+"title": "Unit 67 · Opinions, agreeing and disagreeing",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u68",
+"title": "Unit 68 · Likes, dislikes, attitudes and preferences",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u69",
+"title": "Unit 69 · Greetings, farewells and special expressions",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u70",
+"title": "Unit 70 · Prefixes: changing meaning",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 61–70"
+},
+{
+"id": "viu-u71",
+"title": "Unit 71 · Suffixes: forming nouns",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u72",
+"title": "Unit 72 · Suffixes: forming adjectives",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u73",
+"title": "Unit 73 · Compound nouns",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u74",
+"title": "Unit 74 · Word partners",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u75",
+"title": "Unit 75 · Fixed phrases",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u76",
+"title": "Unit 76 · Fixed phrases in conversation",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u77",
+"title": "Unit 77 · Verb or adjective + preposition",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u78",
+"title": "Unit 78 · Prepositional phrases",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u79",
+"title": "Unit 79 · Phrasal verbs 1: form and meaning",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u80",
+"title": "Unit 80 · Phrasal verbs 2: grammar and style",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 71–80"
+},
+{
+"id": "viu-u81",
+"title": "Unit 81 · Make, do and take: uses and phrases",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u82",
+"title": "Unit 82 · Key verbs: give, keep and miss",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u83",
+"title": "Unit 83 · Get: uses, phrases and phrasal verbs",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u84",
+"title": "Unit 84 · Go: meanings and expressions",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u85",
+"title": "Unit 85 · The senses",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u86",
+"title": "Unit 86 · Uncountable nouns",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u87",
+"title": "Unit 87 · Verb constructions 1",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u88",
+"title": "Unit 88 · Verb constructions 2",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u89",
+"title": "Unit 89 · Adjectives",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u90",
+"title": "Unit 90 · Prepositions: place and movement",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 81–90"
+},
+{
+"id": "viu-u91",
+"title": "Unit 91 · Adverbs",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u92",
+"title": "Unit 92 · Time and sequence",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u93",
+"title": "Unit 93 · Addition and contrast",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u94",
+"title": "Unit 94 · Reason, purpose, result, condition",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u95",
+"title": "Unit 95 · Formal and informal English",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u96",
+"title": "Unit 96 · Completing forms and CVs",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u97",
+"title": "Unit 97 · Writing an essay",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u98",
+"title": "Unit 98 · Formal letters and emails",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u99",
+"title": "Unit 99 · Informal emails and messages",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "viu-u100",
+"title": "Unit 100 · ",
+"date": "2026-12-11",
+"book": "English Vocabulary in Use · Intermediate",
+"n": 8,
+"pack": "packs/viu.json",
+"grp": "Units 91–100"
+},
+{
+"id": "pv-u01",
+"title": "Unit 01 · Phrasal verbs: the basics",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u02",
+"title": "Unit 02 · The meaning of phrasal verbs",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u03",
+"title": "Unit 03 · Particles in phrasal verbs",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u04",
+"title": "Unit 04 · Nouns and adjectives based on phrasal verbs",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u05",
+"title": "Unit 05 · Metaphor and register",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u06",
+"title": "Unit 06 · Come",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u07",
+"title": "Unit 07 · Get",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u08",
+"title": "Unit 08 · Go",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u09",
+"title": "Unit 09 · Look",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u10",
+"title": "Unit 10 · Make",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 1–10"
+},
+{
+"id": "pv-u11",
+"title": "Unit 11 · Put",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u12",
+"title": "Unit 12 · Take",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u13",
+"title": "Unit 13 · Up",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u14",
+"title": "Unit 14 · Out",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u15",
+"title": "Unit 15 · Off",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u16",
+"title": "Unit 16 · On and in",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u17",
+"title": "Unit 17 · Down and over",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u18",
+"title": "Unit 18 · Around and about",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u19",
+"title": "Unit 19 · For and with",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u20",
+"title": "Unit 20 · Through and back",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 11–20"
+},
+{
+"id": "pv-u21",
+"title": "Unit 21 · Into and away",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u22",
+"title": "Unit 22 · Time: spending time",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u23",
+"title": "Unit 23 · Time: passing of time",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u24",
+"title": "Unit 24 · Location",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u25",
+"title": "Unit 25 · Cause and effect",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u26",
+"title": "Unit 26 · Change",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u27",
+"title": "Unit 27 · Success and failure",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u28",
+"title": "Unit 28 · Starting and finishing",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u29",
+"title": "Unit 29 · Actions and movement",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u30",
+"title": "Unit 30 · Destroying and reacting to destruction",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 21–30"
+},
+{
+"id": "pv-u31",
+"title": "Unit 31 · Communication",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u32",
+"title": "Unit 32 · Describing people and places",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u33",
+"title": "Unit 33 · Describing public events",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u34",
+"title": "Unit 34 · Describing situations",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u35",
+"title": "Unit 35 · Giving and getting information",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u36",
+"title": "Unit 36 · Solving problems",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u37",
+"title": "Unit 37 · Decisions and plans",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u38",
+"title": "Unit 38 · Disagreeing",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u39",
+"title": "Unit 39 · Persuading",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u40",
+"title": "Unit 40 · Praising and criticizing",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 31–40"
+},
+{
+"id": "pv-u41",
+"title": "Unit 41 · Exclamations and warnings",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u42",
+"title": "Unit 42 · Things the teacher says",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u43",
+"title": "Unit 43 · Student life: courses and exams",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u44",
+"title": "Unit 44 · Student life: reading and writing",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u45",
+"title": "Unit 45 · Work: jobs and career",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u46",
+"title": "Unit 46 · Work: being busy",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u47",
+"title": "Unit 47 · Money: salaries, bills, payments",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u48",
+"title": "Unit 48 · Money: buying and selling",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u49",
+"title": "Unit 49 · Business",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u50",
+"title": "Unit 50 · Calling people",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 41–50"
+},
+{
+"id": "pv-u51",
+"title": "Unit 51 · Feelings",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u52",
+"title": "Unit 52 · Relationships",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u53",
+"title": "Unit 53 · Relationships: problems",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u54",
+"title": "Unit 54 · Secrets and conversations",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u55",
+"title": "Unit 55 · Stages through life",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u56",
+"title": "Unit 56 · Health",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u57",
+"title": "Unit 57 · Sport",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u58",
+"title": "Unit 58 · Homes and daily routines",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u59",
+"title": "Unit 59 · Socializing",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u60",
+"title": "Unit 60 · Food and drink",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 51–60"
+},
+{
+"id": "pv-u61",
+"title": "Unit 61 · Weather",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u62",
+"title": "Unit 62 · Travel",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u63",
+"title": "Unit 63 · Driving and cycling",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u64",
+"title": "Unit 64 · Mobile devices",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u65",
+"title": "Unit 65 · Computers",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u66",
+"title": "Unit 66 · News",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u67",
+"title": "Unit 67 · Crime",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u68",
+"title": "Unit 68 · Power and authority",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u69",
+"title": "Unit 69 · American and Australian phrasal verbs",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "pv-u70",
+"title": "Unit 70 · Academic writing",
+"date": "2026-12-11",
+"book": "English Phrasal Verbs in Use · Intermediate",
+"n": 8,
+"pack": "packs/pv.json",
+"grp": "Units 61–70"
+},
+{
+"id": "idm-u01",
+"title": "Unit 01 · What are idioms?",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u02",
+"title": "Unit 02 · Using your dictionary",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u03",
+"title": "Unit 03 · Happiness and sadness",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u04",
+"title": "Unit 04 · Anger",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u05",
+"title": "Unit 05 · Knowing and understanding",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u06",
+"title": "Unit 06 · Experience and perception",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u07",
+"title": "Unit 07 · Success and failure",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u08",
+"title": "Unit 08 · Having problems",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u09",
+"title": "Unit 09 · Dealing with problems",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u10",
+"title": "Unit 10 · Power and authority",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 1–10"
+},
+{
+"id": "idm-u11",
+"title": "Unit 11 · Structuring and talking about arguments",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u12",
+"title": "Unit 12 · Conversational responses",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u13",
+"title": "Unit 13 · Praise and criticism",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u14",
+"title": "Unit 14 · Opinions on people and actions",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u15",
+"title": "Unit 15 · Behavior and attitudes",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u16",
+"title": "Unit 16 · Reacting to what others say",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u17",
+"title": "Unit 17 · Danger",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u18",
+"title": "Unit 18 · Effort",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u19",
+"title": "Unit 19 · Necessity and desirability",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u20",
+"title": "Unit 20 · Probability and luck",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 11–20"
+},
+{
+"id": "idm-u21",
+"title": "Unit 21 · Social status",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u22",
+"title": "Unit 22 · Human relationships",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u23",
+"title": "Unit 23 · Size and position",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u24",
+"title": "Unit 24 · Money",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u25",
+"title": "Unit 25 · Work",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u26",
+"title": "Unit 26 · Speed, distance and intensity",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u27",
+"title": "Unit 27 · Communication 1: words and language",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u28",
+"title": "Unit 28 · Communication 2: expressing yourself",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u29",
+"title": "Unit 29 · Life and experience: proverbs",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u30",
+"title": "Unit 30 · Memory",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 21–30"
+},
+{
+"id": "idm-u31",
+"title": "Unit 31 · Time 1: the past and the future",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u32",
+"title": "Unit 32 · Time 2: clocks and frequency",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u33",
+"title": "Unit 33 · The elements",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u34",
+"title": "Unit 34 · Color",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u35",
+"title": "Unit 35 · Clothes",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u36",
+"title": "Unit 36 · Games and sport",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u37",
+"title": "Unit 37 · Animals 1: describing people",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u38",
+"title": "Unit 38 · Animals 2: describing situations",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u39",
+"title": "Unit 39 · Weapons and war",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u40",
+"title": "Unit 40 · Food",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 31–40"
+},
+{
+"id": "idm-u41",
+"title": "Unit 41 · Roads",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u42",
+"title": "Unit 42 · Houses and household objects",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u43",
+"title": "Unit 43 · Nature",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u44",
+"title": "Unit 44 · Boats and sailing",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u45",
+"title": "Unit 45 · Science, technology and machines",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u46",
+"title": "Unit 46 · Music and theater",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u47",
+"title": "Unit 47 · Finger, thumb, hand",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u48",
+"title": "Unit 48 · Foot, heel, toe",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u49",
+"title": "Unit 49 · Bones, shoulder, arm, leg",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u50",
+"title": "Unit 50 · Head",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 41–50"
+},
+{
+"id": "idm-u51",
+"title": "Unit 51 · Face, hair, neck, chest",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u52",
+"title": "Unit 52 · Eyes",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u53",
+"title": "Unit 53 · Ear, lips, mouth, nose, teeth, tongue",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u54",
+"title": "Unit 54 · Heart",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u55",
+"title": "Unit 55 · Brain, mind, blood and guts",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u56",
+"title": "Unit 56 · Back",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u57",
+"title": "Unit 57 · Long",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u58",
+"title": "Unit 58 · Line",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u59",
+"title": "Unit 59 · Act, action, activity",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u60",
+"title": "Unit 60 · Good and bad",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 51–60"
+},
+{
+"id": "idm-u61",
+"title": "Unit 61 · Ground",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 61–70"
+},
+{
+"id": "idm-u62",
+"title": "Unit 62 · Similes and idioms with like and as",
+"date": "2026-12-11",
+"book": "English Idioms in Use · Intermediate",
+"n": 8,
+"pack": "packs/idm.json",
+"grp": "Units 61–70"
+},
+{
+"id": "col-u01",
+"title": "Unit 01 · What is a collocation?",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u02",
+"title": "Unit 02 · Finding, recording and learning collocations",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u03",
+"title": "Unit 03 · Using your dictionary",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u04",
+"title": "Unit 04 · Types of collocation",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u05",
+"title": "Unit 05 · Register",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u06",
+"title": "Unit 06 · Intensifying adverbs",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u07",
+"title": "Unit 07 · Everyday verbs 1",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u08",
+"title": "Unit 08 · Everyday verbs 2",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u09",
+"title": "Unit 09 · Everyday verbs 3",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u10",
+"title": "Unit 10 · Synonyms and confusable words 1",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 1–10"
+},
+{
+"id": "col-u11",
+"title": "Unit 11 · Synonyms and confusable words 2",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u12",
+"title": "Unit 12 · Metaphor",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u13",
+"title": "Unit 13 · Weather",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u14",
+"title": "Unit 14 · Travel",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u15",
+"title": "Unit 15 · Countryside",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u16",
+"title": "Unit 16 · Towns and cities",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u17",
+"title": "Unit 17 · People: character and behavior",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u18",
+"title": "Unit 18 · People: physical appearance",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u19",
+"title": "Unit 19 · Families",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u20",
+"title": "Unit 20 · Relationships",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 11–20"
+},
+{
+"id": "col-u21",
+"title": "Unit 21 · Houses, flats and rooms",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u22",
+"title": "Unit 22 · Eating and drinking",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u23",
+"title": "Unit 23 · Films and books",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u24",
+"title": "Unit 24 · Music",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u25",
+"title": "Unit 25 · Sport",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u26",
+"title": "Unit 26 · Health and illness",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u27",
+"title": "Unit 27 · Using the Internet",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u28",
+"title": "Unit 28 · Study and learning",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u29",
+"title": "Unit 29 · Presentations",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u30",
+"title": "Unit 30 · Work",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 21–30"
+},
+{
+"id": "col-u31",
+"title": "Unit 31 · Business",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u32",
+"title": "Unit 32 · Academic writing 1: giving opinions",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u33",
+"title": "Unit 33 · Academic writing 2: structuring an argument",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u34",
+"title": "Unit 34 · Laws and punishments",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u35",
+"title": "Unit 35 · Crime",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u36",
+"title": "Unit 36 · News",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u37",
+"title": "Unit 37 · Money",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u38",
+"title": "Unit 38 · War and peace",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u39",
+"title": "Unit 39 · Global problems",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u40",
+"title": "Unit 40 · Time",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 31–40"
+},
+{
+"id": "col-u41",
+"title": "Unit 41 · Sound",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u42",
+"title": "Unit 42 · Distance and size",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u43",
+"title": "Unit 43 · Color and light",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u44",
+"title": "Unit 44 · Texture",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u45",
+"title": "Unit 45 · Taste and smell",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u46",
+"title": "Unit 46 · Number and frequency",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u47",
+"title": "Unit 47 · Movement and speed",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u48",
+"title": "Unit 48 · Change",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u49",
+"title": "Unit 49 · Ways of speaking",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u50",
+"title": "Unit 50 · Ways of walking",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 41–50"
+},
+{
+"id": "col-u51",
+"title": "Unit 51 · Starting and finishing",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u52",
+"title": "Unit 52 · Talking about success and failure",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u53",
+"title": "Unit 53 · Talking about cause and effect",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u54",
+"title": "Unit 54 · Remembering and sensing",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u55",
+"title": "Unit 55 · Agreeing and disagreeing",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u56",
+"title": "Unit 56 · Talking about beliefs and opinions",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u57",
+"title": "Unit 57 · Deciding and choosing",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u58",
+"title": "Unit 58 · Claiming and denying",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u59",
+"title": "Unit 59 · Liking and disliking",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "col-u60",
+"title": "Unit 60 · Praising and criticizing",
+"date": "2026-12-11",
+"book": "English Collocations in Use · Intermediate",
+"n": 8,
+"pack": "packs/col.json",
+"grp": "Units 51–60"
+},
+{
+"id": "db1-u03",
+"title": "Unit 03 · Fun and games",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u06",
+"title": "Unit 06 · Learning and doing",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u09",
+"title": "Unit 09 · Coming and going",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u12",
+"title": "Unit 12 · Friends and relations",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u15",
+"title": "Unit 15 · Buying and selling",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 65,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u18",
+"title": "Unit 18 · Inventions and discoveries",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u21",
+"title": "Unit 21 · Sending and receiving",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u24",
+"title": "Unit 24 · People and daily life",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u27",
+"title": "Unit 27 · Working and earning",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u30",
+"title": "Unit 30 · Body and lifestyle",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u33",
+"title": "Unit 33 · Creating and building",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u36",
+"title": "Unit 36 · Nature and the universe",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u39",
+"title": "Unit 39 · Laughing and crying",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db1-u42",
+"title": "Unit 42 · Problems and solutions",
+"date": "2026-12-11",
+"book": "Destination B1",
+"n": 66,
+"pack": "packs/db1.json",
+"grp": ""
+},
+{
+"id": "db2-u02",
+"title": "Unit 02 · Travel and transport",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 102,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u04",
+"title": "Unit 04 · Hobbies sport and games",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 104,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u06",
+"title": "Unit 06 · Science and technology",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 90,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u08",
+"title": "Unit 08 · The media",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 88,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u10",
+"title": "Unit 10 · People and society",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 99,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u12",
+"title": "Unit 12 · The law and crime",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 98,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u14",
+"title": "Unit 14 · Health and fitness",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 94,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u16",
+"title": "Unit 16 · Food and drink",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 101,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u18",
+"title": "Unit 18 · Education and learning",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 110,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u20",
+"title": "Unit 20 · Weather and the environment",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 102,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u22",
+"title": "Unit 22 · Money and shopping",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 104,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u24",
+"title": "Unit 24 · Entertainment",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 95,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u26",
+"title": "Unit 26 · Fashion and design",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 94,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "db2-u28",
+"title": "Unit 28 · Work and business",
+"date": "2026-12-11",
+"book": "Destination B2",
+"n": 94,
+"pack": "packs/db2.json",
+"grp": ""
+},
+{
+"id": "dc1-u02",
+"title": "Unit 02 · Thinking and learning",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 132,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u04",
+"title": "Unit 04 · Change and technology",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 126,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u06",
+"title": "Unit 06 · Time and work",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 135,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u08",
+"title": "Unit 08 · Movement and transport",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 150,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u10",
+"title": "Unit 10 · Communication and the media",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 159,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u12",
+"title": "Unit 12 · Chance and nature",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 132,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u14",
+"title": "Unit 14 · Quantity and money",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 161,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u16",
+"title": "Unit 16 · Materials and the built environment",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 149,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u18",
+"title": "Unit 18 · Reactions and health",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 128,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u20",
+"title": "Unit 20 · Power and social issues",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 130,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u22",
+"title": "Unit 22 · Quality and the arts",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 132,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u24",
+"title": "Unit 24 · Relationships and people",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 143,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "dc1-u26",
+"title": "Unit 26 · Preference and leisure activities",
+"date": "2026-12-11",
+"book": "Destination C1 & C2",
+"n": 128,
+"pack": "packs/dc1.json",
+"grp": ""
+},
+{
+"id": "qz09-s01",
+"title": "TỪ VỰNG NGẪU NHIÊN CẦN NHỚ",
+"date": "2026-12-11",
+"book": "TỪ VỰNG NGẪU NHIÊN CẦN NHỚ",
+"n": 10,
+"pack": "packs/qz09.json"
+},
+{
+"id": "qz18-s01",
+"title": "Anti-aging creams (Listen a minute)",
+"date": "2026-12-11",
+"book": "LISTEN A MINUTE (CÁC TOPIC)",
+"n": 14,
+"pack": "packs/qz18.json"
+},
+{
+"id": "qz18-s02",
+"title": "I hate alcohol",
+"date": "2026-12-11",
+"book": "LISTEN A MINUTE (CÁC TOPIC)",
+"n": 17,
+"pack": "packs/qz18.json"
+},
+{
+"id": "qz18-s03",
+"title": "AIRPORTS",
+"date": "2026-12-11",
+"book": "LISTEN A MINUTE (CÁC TOPIC)",
+"n": 22,
+"pack": "packs/qz18.json"
+},
+{
+"id": "qz18-s04",
+"title": "Listen a minute (28/7/2026)",
+"date": "2026-12-11",
+"book": "LISTEN A MINUTE (CÁC TOPIC)",
+"n": 22,
+"pack": "packs/qz18.json"
+},
+{
+"id": "qz18-s05",
+"title": "AIRPLANES",
+"date": "2026-12-11",
+"book": "LISTEN A MINUTE (CÁC TOPIC)",
+"n": 15,
+"pack": "packs/qz18.json"
+},
+{
+"id": "qz25-s01",
+"title": "BBC NEWS 15.7.2026",
+"date": "2026-12-11",
+"book": "BBC GLOBAL NEWS",
+"n": 13,
+"pack": "packs/qz25.json"
+},
+{
+"id": "qz25-s02",
+"title": "BBC NEWS (17.7.2026)",
+"date": "2026-12-11",
+"book": "BBC GLOBAL NEWS",
+"n": 8,
+"pack": "packs/qz25.json"
+},
+{
+"id": "qz25-s03",
+"title": "BBC News (24/22/20.7.2026)",
+"date": "2026-12-11",
+"book": "BBC GLOBAL NEWS",
+"n": 43,
+"pack": "packs/qz25.json"
+},
+{
+"id": "sp2-hanoi",
+"title": "Describe a city you like to visit · Hanoi",
+"date": "2026-12-09",
+"book": "IELTS Speaking Part 2",
+"n": 30,
+"file": "lessons/sp2-hanoi.json",
+"reading": true,
+"nr": 1,
+"rk": "Speaking",
+"rkl": "Học qua Speaking"
+},
+{
+"id": "qz13-s01",
+"title": "DESCRIBE LOCATION, ACTIVITIES & EXPERIENCES , APPEARANCE & ATMOSPHERE (NGỌC BÍCH IELTS BUỔI 10)",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 86,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s02",
+"title": "IDIOMS DESCRIBE FEELINGS (YOUTUBE)",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 59,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s03",
+"title": "TỪ VỰNG MIÊU TẢ NGƯỜI - SPEAKING PART 2 (NGỌC BÍCH IELTS) - BUỔI 9",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 202,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s04",
+"title": "DESCRIBE A SUCCESSFUL PERSON YOU ADMIRE",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 42,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s05",
+"title": "DESCRIBE A TIME WHEN YOU SUCCEEDED IN DOING SOMETHING THAT WAS DIFFICULT",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 34,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s06",
+"title": "DESCRIBE A TIME WHEN YOU TAUGHT A FRIEND OR RELATIVE SOMETHING",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 29,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s07",
+"title": "DESCRIBE A TIME WHEN YOU MADE A DECISION TO WAIT FOR SOMETHING (CÁCH 2)",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 34,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s08",
+"title": "Describe a time when you were late for an important appointment",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 13,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s09",
+"title": "Describe an enjoyable experience in your childhood",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 12,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s10",
+"title": "Describe an occasion when you spent time with a child",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 12,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s11",
+"title": "Describe a time when you made a decision to wait for something",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 19,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz13-s12",
+"title": "Describe a time when you were late for an important appointment",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 8,
+"pack": "packs/qz13.json"
+},
+{
+"id": "qz11-s01",
+"title": "CHỦ ĐỀ TEA OR COFFEE (Buổi 7 Ngọc Bích)",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 31,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s02",
+"title": "CHỦ ĐỀ: FILMS",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 48,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s03",
+"title": "SPEAKING PART 1 (HAPPY LIFE & MARRIAGE)",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 59,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s04",
+"title": "TOPIC: CÔNG VIỆC VÀ CHỖ Ở - WORK AND ACCOMMODATION",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 33,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s05",
+"title": "TOPIC: HELPING OTHERS",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 39,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s06",
+"title": "Food 3 (COLLOCATION) _ IELTS SPEAKING",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 7,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s07",
+"title": "Food 2 (IELTS SPEAKING)",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 8,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s08",
+"title": "Food (IELTS SPEAKING)",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 10,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz11-s09",
+"title": "VACATION",
+"date": "2026-12-11",
+"book": "PRACTICE SPEAKING IELTS PART 1",
+"n": 29,
+"pack": "packs/qz11.json"
+},
+{
+"id": "qz12-s01",
+"title": "VIDEO 3 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 164,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz12-s02",
+"title": "VIDEO 4 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 107,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz12-s03",
+"title": "VIDEO 2 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 131,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz12-s04",
+"title": "VIDEO 1 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 87,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz20-s01",
+"title": "A perfect birthday gift",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 39,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz20-s02",
+"title": "Social Media",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 28,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz20-s03",
+"title": "Your Closet can save the Earth",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 24,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz20-s04",
+"title": "A mountain or Beach Lover?",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 41,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz16-s01",
+"title": "SPEAKING PART 1: MUSICAL INSTRUMENTS & PUBLIC TRANSPORT (IELTS NGỌC BÍCH) - BUỔI 8",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 17,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s02",
+"title": "TỪ VỰNG SAU CÁC BUỔI HỌC (2) - FISHING AND GIFT GIVING",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 51,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s03",
+"title": "BUỔI 7. TEA.COFFEE.FILMS (IELTS NGỌC BÍCH)",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 47,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s04",
+"title": "TỪ VỰNG TỔNG HỢP SAU CÁC BUỔI HỌC 1-5",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 92,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s05",
+"title": "NOISE.FILM.MUSIC.COFFEE.TEA (IELTS NGỌC BÍCH)",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 334,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s06",
+"title": "BUỔI 3.4.5.ROBOT.GEOGRAPHY.HELPING OTHERS.GIFTS.FISHING (IELTS NGỌC BÍCH)",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 89,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s07",
+"title": "BÀI 2 (SPORTS< MOVIES< READING)",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 241,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s08",
+"title": "IELTS NGỌC BÍCH - JOB AND STUDY (BUỔI 1)",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 202,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz16-s09",
+"title": "30 từ vựng hay gặp - Ngọc Bích Ielts",
+"date": "2026-12-11",
+"book": "IELTS NGỌC BÍCH",
+"n": 6,
+"pack": "packs/qz16.json"
+},
+{
+"id": "qz08-s01",
+"title": "MOCK TEST 1 (Cam Vocab 12)",
+"date": "2026-12-11",
+"book": "MOCK TEST PRACTICE (HUYỀN)",
+"n": 145,
+"pack": "packs/qz08.json"
+},
+{
+"id": "qz10-s01",
+"title": "SIMULATION TEST 1 - HUYỀN. VERSION 2",
+"date": "2026-12-11",
+"book": "SIMULATION TEST - HUYỀN",
+"n": 117,
+"pack": "packs/qz10.json"
+},
+{
+"id": "qz10-s02",
+"title": "SIMULATION TEST 1 - HUYỀN. VERSION 1",
+"date": "2026-12-11",
+"book": "SIMULATION TEST - HUYỀN",
+"n": 51,
+"pack": "packs/qz10.json"
+},
+{
+"id": "w2-wealth",
+"title": "Wealth, health and happiness",
+"date": "2026-12-09",
+"book": "IELTS Writing Task 2",
+"n": 56,
+"file": "lessons/w2-wealth.json",
+"reading": true,
+"nr": 2,
+"rk": "Writing",
+"rkl": "Học qua Writing"
+},
+{
+"id": "w2-technology",
+"title": "Teenagers and technology in learning",
+"date": "2026-12-09",
+"book": "IELTS Writing Task 2",
+"n": 34,
+"file": "lessons/w2-technology.json",
+"reading": true,
+"nr": 1,
+"rk": "Writing",
+"rkl": "Học qua Writing"
+},
+{
+"id": "w2-recruitment",
+"title": "Recruitment: innovation vs. teamwork",
+"date": "2026-12-09",
+"book": "IELTS Writing Task 2",
+"n": 37,
+"file": "lessons/w2-recruitment.json",
+"reading": true,
+"nr": 1,
+"rk": "Writing",
+"rkl": "Học qua Writing"
+},
+{
+"id": "w2-intelligent-life",
+"title": "Contacting intelligent life in space",
+"date": "2026-12-09",
+"book": "IELTS Writing Task 2",
+"n": 35,
+"file": "lessons/w2-intelligent-life.json",
+"reading": true,
+"nr": 1,
+"rk": "Writing",
+"rkl": "Học qua Writing"
+},
+{
+"id": "qz17-s01",
+"title": "TỪ VỰNG CÁCH 2 - FINANCIAL LITERACY (WRI TASK 2 - HUY FORUM)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 61,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s02",
+"title": "STAY-AT-HOME FATHERS (WRI TASK 2 - HUY FORUM) - VERSION 2 (ADVANCED)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 58,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s03",
+"title": "STAY-AT-HOME FATHERS (WRI TASK 2 - HUY FORUM) - VERSION 1",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 49,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s04",
+"title": "ADVANCES IN TECHNOLOGY CAN WIDEN THE GAP BETWEEN THE RICH AND THE POOR (WRI TASK 2 - HUY FORUM)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 73,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s05",
+"title": "FINANCIAL EDUCATION & FINANCIAL LITERACY (Writing Task 2 - Huy Forum) - CÁCH 1+2",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 61,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s06",
+"title": "HỌC ĐẠI HỌC HAY ĐI LÀM SAU CẤP 3 (FIGHTER) - WRITING TASK 2",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 49,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s07",
+"title": "SỨC MẠNH TRUYỀN THÔNG (WRITING TASK 2 - CAMB VOCAB 19) - HM",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 162,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s08",
+"title": "ROBOT XUẤT HIỆN (WRITING TASK 2 - FIGHTER)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 72,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s09",
+"title": "ƯU TIÊN HÀNG ĐẦU CỦA DOANH NGHIỆP LÀ KIẾM TIỀN (WRITING TASK 2 - FIGHTER) - CÁCH VIẾT 2",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 60,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s10",
+"title": "ƯU TIÊN HÀNG ĐẦU CỦA DOANH NGHIỆP LÀ KIẾM TIỀN - WRITING TASK 2 (FIGHTER)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 79,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s11",
+"title": "ƯU TIÊN HÀNG ĐẦU CỦA DOANH NGHIỆP LÀ TIỀN + LƯƠNG QUAN TRỌNG NHẤT (WRITING TASK 2 - FIGHTER) - Phần 1",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 64,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s12",
+"title": "CHỦ ĐỀ EDUCATION (PHẦN 2) - WRITING TASK 2",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 55,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s13",
+"title": "TOPIC EDUCATION (WRITING TASK 2) - FIGHTER",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 180,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s14",
+"title": "WRITING TASK 2.HUYỀN (GLOBALISATION/GLOBALIZATION)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 23,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s15",
+"title": "LƯƠNG LÀ YẾU TỐ QUAN TRỌNG NHẤT KHI QUYẾT ĐỊNH NGHỀ NGHIỆP (bản Final)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 47,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s16",
+"title": "Lương là yếu tố quan trọng nhất khi quyết định nghề nghiệp",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 63,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s17",
+"title": "Chất lượng cuộc sống ở đô thị xấu đi",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 5,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s18",
+"title": "Water Pollution (Writing Task 2 - Huy Forum)",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 55,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s19",
+"title": "The most important aim of science",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 50,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz17-s20",
+"title": "Spoken Communication and Written Communication",
+"date": "2026-12-11",
+"book": "TỪ MỚI TRONG WRITING TASK 2",
+"n": 50,
+"pack": "packs/qz17.json"
+},
+{
+"id": "qz15-s01",
+"title": "TỪ VỰNG PROCESS (WRITING TASK 1)",
+"date": "2026-12-11",
+"book": "TỪ MỚI WRITING TASK 1",
+"n": 105,
+"pack": "packs/qz15.json"
+},
+{
+"id": "qz15-s02",
+"title": "TỪ VỰNG DYNAMIC CHART BAND 9 (WRITING TASK 1)",
+"date": "2026-12-11",
+"book": "TỪ MỚI WRITING TASK 1",
+"n": 110,
+"pack": "packs/qz15.json"
+},
+{
+"id": "qz19-s01",
+"title": "WRITING TASK 2 - HỌC ĐẠI HỌC HAY ĐI LÀM SAU TỐT NGHIỆP CẤP 3 (FIGHTER - HM)",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 1,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s02",
+"title": "TỪ VỰNG BAND 9.0 FIGHTER",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 50,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s03",
+"title": "Bài 7 PLACES (IELTS FIGHTER)",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 113,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s04",
+"title": "Bài 6: Things (physical objects & concepts)",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 90,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s05",
+"title": "Bài 5 - Part events and activities (IELTS FIGHTER)",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 98,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s06",
+"title": "Bài 4. HEALTH & PLACE -IELTS FIGHTER",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 124,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s07",
+"title": "JOB AND STUDY (BUỔI 3) - IELTS FIGHTER",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 96,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s08",
+"title": "IELTS FIGHTER - LEISURE ACTIVITIES (BUỔI 2)",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 78,
+"pack": "packs/qz19.json"
+},
+{
+"id": "qz19-s09",
+"title": "IELTS FIGHTER-FOOD AND DAILY ACTIVITIES (LESSON 1)",
+"date": "2026-12-11",
+"book": "IELTS FIGHTER",
+"n": 25,
+"pack": "packs/qz19.json"
+}
+]
