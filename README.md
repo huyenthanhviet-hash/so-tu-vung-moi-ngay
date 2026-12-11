@@ -2,7 +2,7 @@
 
 Bản sao mã nguồn của website học từ vựng IELTS, phiên bản 11/12/2026 · 12:00.
 
-Link đang dùng: https://claude.ai/artifact/3itv9V8s3ySgz2D7VJVmJY (bản cũ: https://claude.ai/artifact/LmeGbAPaN1TbJaw3pbRjco)
+Link đang dùng: http://localhost:8000 (chạy máy chủ cục bộ theo hướng dẫn bên dưới)
 
 ## Trong thư mục có gì
 
