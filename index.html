@@ -439,7 +439,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:13px;color:
 </form></div>
 <div id="wpop" role="dialog" aria-label="Thông tin từ vựng"></div>
 <button id="revfab" data-review="1" hidden></button>
-<footer><div class="wrap" id="foot"><b>Phiên bản 12/12 · 18:30</b> · Tiến độ học được lưu theo tài khoản Claude của bạn khi trang có kết nối lưu trữ; nếu không, chỉ lưu trên trình duyệt này.</div></footer>
+<footer><div class="wrap" id="foot"><b>Phiên bản 12/12 · 21:00</b> · Tiến độ học được lưu theo tài khoản Claude của bạn khi trang có kết nối lưu trữ; nếu không, chỉ lưu trên trình duyệt này.</div></footer>
 
 <script>
 {
@@ -1681,7 +1681,7 @@ document.addEventListener('keydown',e=>{if(EDW||/INPUT|SELECT|TEXTAREA/.test(e.t
 if(canSpeak)try{speechSynthesis.getVoices();speechSynthesis.addEventListener('voiceschanged',()=>{if(document.activeElement?.id!=='avoice')filters()})}catch(e){}
 
 /* ---------- loading ---------- */
-const BUILD='b20261212-1830';
+const BUILD='b20261212-2100';
 async function verCheck(){try{const t=await(await fetch('index.html?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const BUILD='([^']+)'/);if(m&&m[1]!==BUILD&&!$('#newver')){/* đang ở trang chủ thì tự tải bản mới, mỗi bản chỉ thử một lần */if(mode==='bai-hoc'&&!UP&&!EDW&&performance.now()<15000){let go1=false;try{if(sessionStorage.getItem('vocab-rl')!==m[1]){sessionStorage.setItem('vocab-rl',m[1]);go1=true}}catch(e){}if(go1){saveLocal();location.reload();return}}const b=document.createElement('div');b.id='newver';b.setAttribute('role','status');b.innerHTML='<span>Đã có phiên bản mới của trang. Tải lại để dùng bản mới và lưu tiến độ chính xác.</span><button class="btn pri" id="newverbtn">Tải lại ngay</button>';document.body.prepend(b);$('#newverbtn').onclick=()=>{saveLocal();location.reload()}}}catch(e){}}
 setTimeout(verCheck,1500);setInterval(verCheck,600000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
 const BORD={};
