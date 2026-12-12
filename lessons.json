@@ -814,49 +814,560 @@
 "grp": "Listening cấp tốc"
 },
 {
-"id": "qz05-s01",
-"title": "DESCRIBE A USEFUL APP (SPEAKING PART 2) _ HUYỀN - HUY FORUM CẤP TỐC",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 48,
-"pack": "packs/qz05.json",
-"grp": "Speaking cấp tốc"
+"id": "sp1-work",
+"title": "Work · Công việc",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 171,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
 },
 {
-"id": "qz05-s02",
-"title": "DESCRIBE A TYPE OF WEATHER YOU LIKE (SPEAKING PART 2 - HUY FORUm)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 79,
-"pack": "packs/qz05.json",
-"grp": "Speaking cấp tốc"
+"id": "sp1-study",
+"title": "Study · Học tập",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 97,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
 },
 {
-"id": "qz05-s03",
-"title": "SPEAKING PART 2 - DESCRIBE A TIME WHEN YOU CHANGED AN IMPORTANT OPINION - HUY FORUM CẤP TỐC 21.11.2026",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 44,
-"pack": "packs/qz05.json",
-"grp": "Speaking cấp tốc"
-},
-{
-"id": "qz05-s04",
-"title": "Describe what you would do if you were given a day off",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 45,
-"pack": "packs/qz05.json",
-"grp": "Speaking cấp tốc"
+"id": "sp1-home",
+"title": "Home & daily routine · Nhà ở và nhịp sống",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 54,
+"pack": "packs/sp1.json",
+"nr": 3,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
 },
 {
 "id": "qz05-s05",
-"title": "SPEAKING DO YOU FEEL TIRED - 15.11.2026 HUY FORUM",
+"title": "Feeling tired · Mệt mỏi và nghỉ ngơi",
 "date": "2026-12-11",
-"book": "IELTS HUY FORUM",
+"book": "IELTS Speaking Part 1",
 "n": 73,
 "pack": "packs/qz05.json",
-"grp": "Speaking cấp tốc"
+"grp": "Bản thân, gia đình và cộng đồng",
+"nr": 2,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-family",
+"title": "Family & marriage · Gia đình và hôn nhân",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 100,
+"pack": "packs/sp1.json",
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-helping",
+"title": "Helping others · Giúp đỡ người khác",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 77,
+"pack": "packs/sp1.json",
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-gifts",
+"title": "Gifts & shopping · Quà tặng và mua sắm",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 58,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-films",
+"title": "Films · Phim ảnh",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 196,
+"pack": "packs/sp1.json",
+"nr": 6,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-music",
+"title": "Music & instruments · Âm nhạc và nhạc cụ",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 111,
+"pack": "packs/sp1.json",
+"nr": 7,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-reading",
+"title": "Books & reading · Đọc sách",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 80,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-sports",
+"title": "Sports · Thể thao",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 189,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-fishing",
+"title": "Fishing · Câu cá",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 60,
+"pack": "packs/sp1.json",
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-teacoffee",
+"title": "Tea & coffee · Trà và cà phê",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Ăn uống",
+"n": 127,
+"pack": "packs/sp1.json",
+"nr": 7,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-food",
+"title": "Food · Ẩm thực",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Ăn uống",
+"n": 61,
+"pack": "packs/sp1.json",
+"nr": 3,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-noise",
+"title": "Noise · Tiếng ồn",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Nơi chốn và đi lại",
+"n": 78,
+"pack": "packs/sp1.json",
+"nr": 8,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-transport",
+"title": "Public transport · Phương tiện công cộng",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Nơi chốn và đi lại",
+"n": 88,
+"pack": "packs/sp1.json",
+"nr": 7,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-geography",
+"title": "Geography & maps · Địa lý và bản đồ",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Nơi chốn và đi lại",
+"n": 65,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-vacation",
+"title": "Vacation & travel · Du lịch",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Nơi chốn và đi lại",
+"n": 74,
+"pack": "packs/sp1.json",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-robots",
+"title": "Robots · Người máy",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Công nghệ và mẫu câu chung",
+"n": 50,
+"pack": "packs/sp1.json",
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-phrases",
+"title": "Useful phrases · Mẫu câu dùng cho mọi chủ đề",
+"date": "2026-12-12",
+"book": "IELTS Speaking Part 1",
+"grp": "Công nghệ và mẫu câu chung",
+"n": 116,
+"pack": "packs/sp1.json",
+"nr": 3,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz13-s03",
+"title": "Describing people · Miêu tả người",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 202,
+"pack": "packs/qz13.json",
+"grp": "Người",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s04",
+"title": "Describe a successful person you admire",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 42,
+"pack": "packs/qz13.json",
+"grp": "Người",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s01",
+"title": "Describing places · Vị trí, cảnh quan, trải nghiệm",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 86,
+"pack": "packs/qz13.json",
+"grp": "Nơi chốn",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "sp2-hanoi",
+"title": "Describe a city you like to visit · Hanoi",
+"date": "2026-12-09",
+"book": "IELTS Speaking Part 2",
+"n": 30,
+"file": "lessons/sp2-hanoi.json",
+"reading": true,
+"nr": 1,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"grp": "Nơi chốn"
+},
+{
+"id": "qz13-s02",
+"title": "Describing feelings · Thành ngữ tả cảm xúc",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 59,
+"pack": "packs/qz13.json",
+"grp": "Cảm xúc",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s05",
+"title": "Describe a time when you succeeded in doing something difficult",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 34,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s06",
+"title": "Describe a time when you taught a friend or relative something",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 29,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s07",
+"title": "Describe a time when you decided to wait (1): a delayed flight",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 34,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s11",
+"title": "Describe a time when you decided to wait (2): a career opportunity",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 19,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s08",
+"title": "Describe a time when you were late for an important appointment",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 20,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s09",
+"title": "Describe an enjoyable experience in your childhood",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 12,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz13-s10",
+"title": "Describe an occasion when you spent time with a child",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 12,
+"pack": "packs/qz13.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz05-s03",
+"title": "Describe a time when you changed an important opinion",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 44,
+"pack": "packs/qz05.json",
+"grp": "Trải nghiệm và quyết định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz05-s01",
+"title": "Describe a useful app",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 48,
+"pack": "packs/qz05.json",
+"grp": "Đồ vật, sở thích và giả định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz05-s02",
+"title": "Describe a type of weather you like",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 79,
+"pack": "packs/qz05.json",
+"grp": "Đồ vật, sở thích và giả định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz05-s04",
+"title": "Describe what you would do with a day off",
+"date": "2026-12-11",
+"book": "IELTS Speaking Part 2",
+"n": 45,
+"pack": "packs/qz05.json",
+"grp": "Đồ vật, sở thích và giả định",
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking",
+"nr": 1
+},
+{
+"id": "qz12-s01",
+"title": "VIDEO 3 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 164,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz12-s02",
+"title": "VIDEO 4 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 107,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz12-s03",
+"title": "VIDEO 2 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 131,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz12-s04",
+"title": "VIDEO 1 (BAND 9 - IELTS ADVANTAGE)",
+"date": "2026-12-11",
+"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
+"n": 87,
+"pack": "packs/qz12.json"
+},
+{
+"id": "qz20-s01",
+"title": "A perfect birthday gift",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 39,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz20-s02",
+"title": "Social Media",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 28,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz20-s03",
+"title": "Your Closet can save the Earth",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 24,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz20-s04",
+"title": "A mountain or Beach Lover?",
+"date": "2026-12-11",
+"book": "Luyện Speaking Bitu",
+"n": 41,
+"pack": "packs/qz20.json"
+},
+{
+"id": "qz08-s01",
+"title": "MOCK TEST 1 (Cam Vocab 12)",
+"date": "2026-12-11",
+"book": "MOCK TEST PRACTICE (HUYỀN)",
+"n": 145,
+"pack": "packs/qz08.json"
+},
+{
+"id": "qz10-s01",
+"title": "SIMULATION TEST 1 - HUYỀN. VERSION 2",
+"date": "2026-12-11",
+"book": "SIMULATION TEST - HUYỀN",
+"n": 117,
+"pack": "packs/qz10.json"
+},
+{
+"id": "qz10-s02",
+"title": "SIMULATION TEST 1 - HUYỀN. VERSION 1",
+"date": "2026-12-11",
+"book": "SIMULATION TEST - HUYỀN",
+"n": 51,
+"pack": "packs/qz10.json"
 },
 {
 "id": "viu-u01",
@@ -3928,344 +4439,12 @@
 "pack": "packs/qz25.json"
 },
 {
-"id": "sp2-hanoi",
-"title": "Describe a city you like to visit · Hanoi",
-"date": "2026-12-09",
-"book": "IELTS Speaking Part 2",
-"n": 30,
-"file": "lessons/sp2-hanoi.json",
-"reading": true,
-"nr": 1,
-"rk": "Speaking",
-"rkl": "Học qua Speaking"
-},
-{
-"id": "qz13-s01",
-"title": "DESCRIBE LOCATION, ACTIVITIES & EXPERIENCES , APPEARANCE & ATMOSPHERE (NGỌC BÍCH IELTS BUỔI 10)",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 86,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s02",
-"title": "IDIOMS DESCRIBE FEELINGS (YOUTUBE)",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 59,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s03",
-"title": "TỪ VỰNG MIÊU TẢ NGƯỜI - SPEAKING PART 2 (NGỌC BÍCH IELTS) - BUỔI 9",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 202,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s04",
-"title": "DESCRIBE A SUCCESSFUL PERSON YOU ADMIRE",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 42,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s05",
-"title": "DESCRIBE A TIME WHEN YOU SUCCEEDED IN DOING SOMETHING THAT WAS DIFFICULT",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 34,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s06",
-"title": "DESCRIBE A TIME WHEN YOU TAUGHT A FRIEND OR RELATIVE SOMETHING",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 29,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s07",
-"title": "DESCRIBE A TIME WHEN YOU MADE A DECISION TO WAIT FOR SOMETHING (CÁCH 2)",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 34,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s08",
-"title": "Describe a time when you were late for an important appointment",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 13,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s09",
-"title": "Describe an enjoyable experience in your childhood",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 12,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s10",
-"title": "Describe an occasion when you spent time with a child",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 12,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s11",
-"title": "Describe a time when you made a decision to wait for something",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 19,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz13-s12",
-"title": "Describe a time when you were late for an important appointment",
-"date": "2026-12-11",
-"book": "IELTS Speaking Part 2",
-"n": 8,
-"pack": "packs/qz13.json"
-},
-{
-"id": "qz11-s01",
-"title": "CHỦ ĐỀ TEA OR COFFEE (Buổi 7 Ngọc Bích)",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 31,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s02",
-"title": "CHỦ ĐỀ: FILMS",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 48,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s03",
-"title": "SPEAKING PART 1 (HAPPY LIFE & MARRIAGE)",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 59,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s04",
-"title": "TOPIC: CÔNG VIỆC VÀ CHỖ Ở - WORK AND ACCOMMODATION",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 33,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s05",
-"title": "TOPIC: HELPING OTHERS",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 39,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s06",
-"title": "Food 3 (COLLOCATION) _ IELTS SPEAKING",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 7,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s07",
-"title": "Food 2 (IELTS SPEAKING)",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 8,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s08",
-"title": "Food (IELTS SPEAKING)",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 10,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz11-s09",
-"title": "VACATION",
-"date": "2026-12-11",
-"book": "PRACTICE SPEAKING IELTS PART 1",
-"n": 29,
-"pack": "packs/qz11.json"
-},
-{
-"id": "qz12-s01",
-"title": "VIDEO 3 (BAND 9 - IELTS ADVANTAGE)",
-"date": "2026-12-11",
-"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
-"n": 164,
-"pack": "packs/qz12.json"
-},
-{
-"id": "qz12-s02",
-"title": "VIDEO 4 (BAND 9 - IELTS ADVANTAGE)",
-"date": "2026-12-11",
-"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
-"n": 107,
-"pack": "packs/qz12.json"
-},
-{
-"id": "qz12-s03",
-"title": "VIDEO 2 (BAND 9 - IELTS ADVANTAGE)",
-"date": "2026-12-11",
-"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
-"n": 131,
-"pack": "packs/qz12.json"
-},
-{
-"id": "qz12-s04",
-"title": "VIDEO 1 (BAND 9 - IELTS ADVANTAGE)",
-"date": "2026-12-11",
-"book": "SPEAKING BAND 9 (IELTS ADVANTAGE YOUTUBE)",
-"n": 87,
-"pack": "packs/qz12.json"
-},
-{
-"id": "qz20-s01",
-"title": "A perfect birthday gift",
-"date": "2026-12-11",
-"book": "Luyện Speaking Bitu",
-"n": 39,
-"pack": "packs/qz20.json"
-},
-{
-"id": "qz20-s02",
-"title": "Social Media",
-"date": "2026-12-11",
-"book": "Luyện Speaking Bitu",
-"n": 28,
-"pack": "packs/qz20.json"
-},
-{
-"id": "qz20-s03",
-"title": "Your Closet can save the Earth",
-"date": "2026-12-11",
-"book": "Luyện Speaking Bitu",
-"n": 24,
-"pack": "packs/qz20.json"
-},
-{
-"id": "qz20-s04",
-"title": "A mountain or Beach Lover?",
-"date": "2026-12-11",
-"book": "Luyện Speaking Bitu",
-"n": 41,
-"pack": "packs/qz20.json"
-},
-{
-"id": "qz16-s01",
-"title": "SPEAKING PART 1: MUSICAL INSTRUMENTS & PUBLIC TRANSPORT (IELTS NGỌC BÍCH) - BUỔI 8",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 17,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s02",
-"title": "TỪ VỰNG SAU CÁC BUỔI HỌC (2) - FISHING AND GIFT GIVING",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 51,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s03",
-"title": "BUỔI 7. TEA.COFFEE.FILMS (IELTS NGỌC BÍCH)",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 47,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s04",
-"title": "TỪ VỰNG TỔNG HỢP SAU CÁC BUỔI HỌC 1-5",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 92,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s05",
-"title": "NOISE.FILM.MUSIC.COFFEE.TEA (IELTS NGỌC BÍCH)",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 334,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s06",
-"title": "BUỔI 3.4.5.ROBOT.GEOGRAPHY.HELPING OTHERS.GIFTS.FISHING (IELTS NGỌC BÍCH)",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 89,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s07",
-"title": "BÀI 2 (SPORTS< MOVIES< READING)",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 241,
-"pack": "packs/qz16.json"
-},
-{
-"id": "qz16-s08",
-"title": "IELTS NGỌC BÍCH - JOB AND STUDY (BUỔI 1)",
-"date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
-"n": 202,
-"pack": "packs/qz16.json"
-},
-{
 "id": "qz16-s09",
-"title": "30 từ vựng hay gặp - Ngọc Bích Ielts",
+"title": "30 từ hay gặp · Ngọc Bích",
 "date": "2026-12-11",
-"book": "IELTS NGỌC BÍCH",
+"book": "TỪ VỰNG NGẪU NHIÊN CẦN NHỚ",
 "n": 6,
 "pack": "packs/qz16.json"
-},
-{
-"id": "qz08-s01",
-"title": "MOCK TEST 1 (Cam Vocab 12)",
-"date": "2026-12-11",
-"book": "MOCK TEST PRACTICE (HUYỀN)",
-"n": 145,
-"pack": "packs/qz08.json"
-},
-{
-"id": "qz10-s01",
-"title": "SIMULATION TEST 1 - HUYỀN. VERSION 2",
-"date": "2026-12-11",
-"book": "SIMULATION TEST - HUYỀN",
-"n": 117,
-"pack": "packs/qz10.json"
-},
-{
-"id": "qz10-s02",
-"title": "SIMULATION TEST 1 - HUYỀN. VERSION 1",
-"date": "2026-12-11",
-"book": "SIMULATION TEST - HUYỀN",
-"n": 51,
-"pack": "packs/qz10.json"
 },
 {
 "id": "w2-technology",
