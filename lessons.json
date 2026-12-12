@@ -535,53 +535,17 @@
 "grp": "300 từ vựng học thuật"
 },
 {
-"id": "qz06-s01",
-"title": "TỪ VỰNG TOPIC 25: SPORT & ACTIVE LIFESTYLE - HUY FORUM - UPDATED",
+"id": "qz06-s24",
+"title": "TỪ VỰNG TOPIC 1: CITIES & URBAN LIFE (HUY FORUM) - UPDATED",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 155,
+"n": 166,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s02",
-"title": "TỪ VỰNG TOPIC 24: POPULATION & MIGRATION - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 184,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s03",
-"title": "TỪ VỰNG TOPIC 23: FINANCE & HOUSEHOLD - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 174,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s04",
-"title": "TỪ VỰNG TOPIC 22: OCEAN & WATER - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 184,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s05",
-"title": "TỪ VỰNG TOPIC 21: WORK & ENVIRONMENT - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 154,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s06",
-"title": "TỪ VỰNG TOPIC 20: TRANSPORT & MOBILITY - HUY FORUM - UPDATED",
+"id": "qz06-s25",
+"title": "TỪ VỰNG TOPIC 2: CRIME & JUSTICE - HUY FORUM - UPDATED",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
 "n": 163,
@@ -589,110 +553,29 @@
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s07",
-"title": "TỪ VỰNG TOPIC 19: TOURISM & TRAVEL - HUY FORUM - UPDATED",
+"id": "qz06-s23",
+"title": "TỪ VỰNG TOPIC 3: CULTURE & HERITAGE - HUY FORUM (UPDATED)",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 152,
+"n": 150,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s08",
-"title": "TỪ VỰNG TOPIC 18: TECHNOLOGY & DIGITAL LIFE - HUY FORUM - UPDATED",
+"id": "qz06-s22",
+"title": "TỪ VỰNG TOPIC 4: ECONOMY & CONSUMERISM - HUY FORUM (UPDATED)",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 158,
+"n": 163,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s09",
-"title": "TỪ VỰNG TOPIC 17: SCIENCE & RESEARCH - HUY FORUM - UPDATED",
+"id": "qz06-s21",
+"title": "TỪ VỰNG TOPIC 5: EDUCATION & LEARNING - HUY FORUM (UPDATED)",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 161,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s10",
-"title": "TỪ VỰNG TOPIC 16: MEDIA & ADVERTISING - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 164,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s11",
-"title": "TỪ VỰNG TOPIC 15: LANGUAGE & COMMUNICATION - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 149,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s12",
-"title": "TỪ VỰNG TOPIC 14: HOUSING & COMMUNITIES - HUY FORUM (UPDATED)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 176,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s13",
-"title": "TỪ VỰNG TOPIC 13: HEALTH & WELL-BEING- HUY FORUM - (UPDATED)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 141,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s14",
-"title": "TỪ VỰNG TOPIC 12: GOVERNMENT & POLICY - HUY FORUM - UPDATED",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 171,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s15",
-"title": "TỪ VỰNG TOPIC 11: GLOBALISATION & TRADE - HUY FORUM (UPDATED)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 180,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s16",
-"title": "TỪ VỰNG TOPIC 10: FOOD & AGRICULTURE - HUY FORUM (UPDATED)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 143,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s17",
-"title": "TỪ VỰNG TOPIC 9: FAMILY & CHILDREN - HUY FORUM (UPDATED)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 144,
-"pack": "packs/qz06.json",
-"grp": "Từ vựng các chủ đề"
-},
-{
-"id": "qz06-s18",
-"title": "TỪ VỰNG TOPIC 8: EQUALITY & SOCIAL CHANGE - HUY FORUM (UPDATED)",
-"date": "2026-12-11",
-"book": "IELTS HUY FORUM",
-"n": 177,
+"n": 145,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
@@ -715,17 +598,116 @@
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s21",
-"title": "TỪ VỰNG TOPIC 5: EDUCATION & LEARNING - HUY FORUM (UPDATED)",
+"id": "qz06-s18",
+"title": "TỪ VỰNG TOPIC 8: EQUALITY & SOCIAL CHANGE - HUY FORUM (UPDATED)",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 145,
+"n": 177,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s22",
-"title": "TỪ VỰNG TOPIC 4: ECONOMY & CONSUMERISM - HUY FORUM (UPDATED)",
+"id": "qz06-s17",
+"title": "TỪ VỰNG TOPIC 9: FAMILY & CHILDREN - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 144,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s16",
+"title": "TỪ VỰNG TOPIC 10: FOOD & AGRICULTURE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 143,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s15",
+"title": "TỪ VỰNG TOPIC 11: GLOBALISATION & TRADE - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 180,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s14",
+"title": "TỪ VỰNG TOPIC 12: GOVERNMENT & POLICY - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 171,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s13",
+"title": "TỪ VỰNG TOPIC 13: HEALTH & WELL-BEING- HUY FORUM - (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 141,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s12",
+"title": "TỪ VỰNG TOPIC 14: HOUSING & COMMUNITIES - HUY FORUM (UPDATED)",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 176,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s11",
+"title": "TỪ VỰNG TOPIC 15: LANGUAGE & COMMUNICATION - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 149,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s10",
+"title": "TỪ VỰNG TOPIC 16: MEDIA & ADVERTISING - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 164,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s09",
+"title": "TỪ VỰNG TOPIC 17: SCIENCE & RESEARCH - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 161,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s08",
+"title": "TỪ VỰNG TOPIC 18: TECHNOLOGY & DIGITAL LIFE - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 158,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s07",
+"title": "TỪ VỰNG TOPIC 19: TOURISM & TRAVEL - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 152,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s06",
+"title": "TỪ VỰNG TOPIC 20: TRANSPORT & MOBILITY - HUY FORUM - UPDATED",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
 "n": 163,
@@ -733,29 +715,47 @@
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s23",
-"title": "TỪ VỰNG TOPIC 3: CULTURE & HERITAGE - HUY FORUM (UPDATED)",
+"id": "qz06-s05",
+"title": "TỪ VỰNG TOPIC 21: WORK & ENVIRONMENT - HUY FORUM - UPDATED",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 150,
+"n": 154,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s24",
-"title": "TỪ VỰNG TOPIC 1: CITIES & URBAN LIFE (HUY FORUM) - UPDATED",
+"id": "qz06-s04",
+"title": "TỪ VỰNG TOPIC 22: OCEAN & WATER - HUY FORUM - UPDATED",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 166,
+"n": 184,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },
 {
-"id": "qz06-s25",
-"title": "TỪ VỰNG TOPIC 2: CRIME & JUSTICE - HUY FORUM - UPDATED",
+"id": "qz06-s03",
+"title": "TỪ VỰNG TOPIC 23: FINANCE & HOUSEHOLD - HUY FORUM - UPDATED",
 "date": "2026-12-11",
 "book": "IELTS HUY FORUM",
-"n": 163,
+"n": 174,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s02",
+"title": "TỪ VỰNG TOPIC 24: POPULATION & MIGRATION - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 184,
+"pack": "packs/qz06.json",
+"grp": "Từ vựng các chủ đề"
+},
+{
+"id": "qz06-s01",
+"title": "TỪ VỰNG TOPIC 25: SPORT & ACTIVE LIFESTYLE - HUY FORUM - UPDATED",
+"date": "2026-12-11",
+"book": "IELTS HUY FORUM",
+"n": 155,
 "pack": "packs/qz06.json",
 "grp": "Từ vựng các chủ đề"
 },

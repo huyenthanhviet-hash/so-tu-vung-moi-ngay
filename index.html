@@ -161,9 +161,10 @@ button{cursor:pointer}
 .imls{display:grid;gap:10px;margin:12px 0}.imr.off{opacity:.55}.imt{display:flex;gap:10px;align-items:flex-start;font-size:17px;cursor:pointer}.imt input{width:20px;height:20px;flex:none;margin-top:3px}.imto{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:8px 0 4px;font-size:14px;color:var(--mut)}.imto select{max-width:100%;min-width:0;flex:1 1 260px}.imr details p{white-space:pre-line;margin:8px 0 0}.imr summary{cursor:pointer;margin:0}
 .spown{display:flex;flex-direction:column;gap:8px;margin-top:14px}.spown textarea{font:inherit;font-size:16px;line-height:1.5;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;box-sizing:border-box;resize:vertical}.spown .kbd{margin:0}.spans .ren,.spans .rvi{white-space:pre-line}[data-own=edit]{margin:0 8px 12px 0}
 .spst h3{display:flex;align-items:center;gap:9px;margin:0 0 4px}.spst h3 i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:14px}.spst{margin-bottom:12px}.spst>.kbd{margin:0 0 10px}
+.spfb{margin-top:14px;border-top:1px solid var(--line,#d9dbe6);padding-top:4px}.spfb h4{margin:14px 0 4px;font-size:15.5px}.spfb ul{margin:0;padding-left:20px;line-height:1.6}.spfb .fbe{list-style:none;padding:0;display:grid;gap:8px}.fbe li{border-left:4px solid var(--no,#d33);padding:2px 0 2px 11px}.fbe small{display:block;color:var(--mut);font-size:14px}.fbe del{color:var(--no,#c22)}.fbe ins{color:var(--ok);font-weight:700;text-decoration:none}.spfb .ren{margin:0;line-height:1.75}.spfb .opts{margin-top:14px}
 .spchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-bottom:12px}.spc{display:flex;flex-direction:column;justify-content:space-between;border:1.5px solid var(--line,#d9dbe6);border-left:5px solid var(--c);border-radius:12px;background:var(--card);padding:9px 11px;gap:6px}.spc.us{border-color:var(--ok)}
 .spf{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.35}.spf:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}.spf b{font-size:16px}.spf .ipa{font-size:13px}.spx{display:flex;align-items:center;justify-content:flex-end;gap:8px;min-height:26px}.spu{border:0;background:none;color:var(--mut);font:inherit;font-size:13px;cursor:pointer;padding:3px 4px}.spc.us .spu{color:var(--ok);font-weight:700}
-.sprow{display:flex;align-items:center;gap:14px}.sprow>div{display:flex;flex-direction:column}.sprow b{font-size:24px;font-variant-numeric:tabular-nums}.sprow .kbd{margin:0}#sptalk audio{width:100%;max-width:460px;margin-top:12px}.sptxt{background:rgba(120,130,170,.1);border-radius:10px;padding:10px 12px;margin:12px 0 0}.spn{margin:10px 0 0}.spans+.spans{border-top:1px solid var(--line,#d9dbe6);margin-top:12px;padding-top:12px}.spans .ren{line-height:1.75}.spcue{margin:6px 0 0;padding-left:20px;line-height:1.6}
+.sprow{display:flex;align-items:center;gap:14px}.sprow>button{flex:none}.sprow>div{display:flex;flex-direction:column}.sprow b{font-size:24px;font-variant-numeric:tabular-nums}.sprow .kbd{margin:0}#sptalk audio{width:100%;max-width:460px;margin-top:12px}.sptxt{background:rgba(120,130,170,.1);border-radius:10px;padding:10px 12px;margin:12px 0 0}.spn{margin:10px 0 0}.spans+.spans{border-top:1px solid var(--line,#d9dbe6);margin-top:12px;padding-top:12px}.spans .ren{line-height:1.75}.spcue{margin:6px 0 0;padding-left:20px;line-height:1.6}
 .gin{display:flex;gap:8px;margin-top:10px;align-items:center;justify-content:space-between}.gin .kbd{margin:0}#gtype{position:absolute;inset:0;width:100%;height:100%;opacity:0;border:0;padding:0;font-size:16px;z-index:5;cursor:default;caret-color:transparent}
 @media(max-width:600px){.gpick{grid-template-columns:1fr}.hero{font-size:44px}.zfig{font-size:52px}.gsl{font-size:18px}.gfield{height:52vh}}
 </style>
@@ -439,7 +440,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:13px;color:
 </form></div>
 <div id="wpop" role="dialog" aria-label="Thông tin từ vựng"></div>
 <button id="revfab" data-review="1" hidden></button>
-<footer><div class="wrap" id="foot"><b>Phiên bản 12/12 · 21:00</b> · Tiến độ học được lưu theo tài khoản Claude của bạn khi trang có kết nối lưu trữ; nếu không, chỉ lưu trên trình duyệt này.</div></footer>
+<footer><div class="wrap" id="foot"><b>Phiên bản 12/12 · 22:30</b> · Tiến độ học được lưu theo tài khoản Claude của bạn khi trang có kết nối lưu trữ; nếu không, chỉ lưu trên trình duyệt này.</div></footer>
 
 <script>
 {
@@ -560,7 +561,7 @@ const covCat=b=>{const u=b.toUpperCase();let m;
  return{c:'VOCABULARY',t:b,g:['#3d3d48','#6b6b7a'],i:'📘'}};
 const COV0={'English Collocations in Use · Intermediate':'collocations-in-use','English Idioms in Use · Intermediate':'idioms-in-use','English Idioms in Use · Advanced':'idioms-in-use-advanced','English Vocabulary in Use · Intermediate':'vocabulary-in-use','Cambridge Vocabulary for IELTS':'vocabulary-for-ielts','Cambridge Grammar for IELTS':'grammar-for-ielts','CAMBRIDGE IELTS ACADEMIC 13':'ielts-13','CAMBRIDGE IELTS ACADEMIC 14':'ielts-14','CAMBRIDGE IELTS ACADEMIC 20':'ielts-20','CAMBRIDGE IELTS ACADEMIC 21':'ielts-21','Destination B1':'destination-b1','Destination B2':'destination-b2','Destination C1 & C2':'destination-c1-c2'};
 const COVA={'IELTS Speaking Part 1':['PRACTICE SPEAKING IELTS PART 1','IELTS NGỌC BÍCH'],'SPEAKING IELTS FIGHTER':['IELTS FIGHTER']};
-const covSrc=b=>COV[b]||((COVA[b]||[]).map(x=>COV[x]).find(Boolean))||(COV0[b]?'covers/'+COV0[b]+'.jpg':'');
+const covSrc=b=>COV[b]||((COVA[b]||[]).map(x=>COV[x]).find(Boolean))||(COV0[b]?'covers/'+COV0[b]+'.jpg?v=2':'');
 const covPic=b=>{if(covSrc(b))return`<div class="pic cov"><img src="${covSrc(b)}" alt="Bìa sách ${esc(b)}" loading="lazy"></div>`;const k=covCat(b);
  return`<div class="pic cov"><div class="gcov" style="--g1:${k.g[0]};--g2:${k.g[1]}" role="img" aria-label="Bìa sách ${esc(b)}"><span class="gc-cat">${esc(k.c)}</span><span class="gc-ttl">${esc(k.t)}</span>${k.n?`<span class="gc-num">${esc(k.n)}</span>`:''}<span class="gc-ico">${k.i}</span></div></div>`};
 /* đẩy bìa lên tài khoản; nếu chưa kết nối thì lần mở sau connect() sẽ tự đẩy bù */
@@ -1200,21 +1201,116 @@ const SPT={'Part 1':[20,30,'20–30 giây'],'Part 2':[60,120,'1–2 phút'],'Par
 function spStop(){if(!SP)return;clearInterval(SP.tm);if(SP.sr){const x=SP.sr;SP.sr=null;try{x.stop()}catch(e){}}if(SP.mr){try{SP.mr.state!=='inactive'&&SP.mr.stop()}catch(e){}}if(SP.dic){SP.dic=false;try{DICT&&DICT.stop().catch(()=>{})}catch(e){}}if(SP.on){SP.on=false;spPaint()}}
 function spLeave(){if(!SP)return;spStop();if(SP.url)try{URL.revokeObjectURL(SP.url)}catch(e){}SP=null}
 function spHeard(t,live){if(!SP)return;SP.txt=t;for(const d of SP.ws){try{if(rx(d.w).test(t))SP.used.add(key(d))}catch(e){}}spPaint()}
-async function spStart(){if(!SP||SP.on)return;stopSpeak();const X=SP;if(X.url){try{URL.revokeObjectURL(X.url)}catch(e){}X.url=''}X.txt='';X.msg='';X.sec=0;X.on=true;X.used.clear();
+async function spStart(){if(!SP||SP.on)return;stopSpeak();const X=SP;if(X.url){try{URL.revokeObjectURL(X.url)}catch(e){}X.url=''}X.txt='';X.base='';X.seg='';X.fb=null;X.fbm='';X.msg='';X.sec=0;X.on=true;X.used.clear();
  X.tm=setInterval(()=>{X.sec++;const t=$('#sptime');if(t)t.textContent=spFmt(X.sec)},1000);spPaint();
  let rec=false;
- if(!DICT&&navigator.mediaDevices&&window.MediaRecorder){try{const st=await navigator.mediaDevices.getUserMedia({audio:true});if(SP!==X||!X.on){st.getTracks().forEach(t=>t.stop());return}
+ if(!DICT&&navigator.mediaDevices&&window.MediaRecorder&&!(TOUCH()&&(window.SpeechRecognition||window.webkitSpeechRecognition))){try{const st=await navigator.mediaDevices.getUserMedia({audio:true});if(SP!==X||!X.on){st.getTracks().forEach(t=>t.stop());return}
    const ch=[];const mr=X.mr=new MediaRecorder(st);mr.ondataavailable=e=>e.data.size&&ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());if(SP!==X)return;X.mr=null;if(ch.length){X.url=URL.createObjectURL(new Blob(ch,{type:mr.mimeType}));spPaint()}};mr.start();rec=true}catch(e){}}
  if(SP!==X||!X.on)return;
  if(DICT){X.dic=true;X.buf='';DICT.start(dictNoLang?undefined:{language:'en'}).catch(()=>{X.dic=false;X.msg='Micro chưa mở được ở đây. Bạn cứ nói to, trang vẫn tính giờ, rồi tự tích những cụm đã dùng.';spPaint()})}
- else{const K=window.SpeechRecognition||window.webkitSpeechRecognition;if(K&&!(rec&&TOUCH())){try{const r=X.sr=new K();r.lang='en-US';r.continuous=true;r.interimResults=true;r.onresult=e=>{let t='';for(const q of e.results)t+=q[0].transcript+' ';spHeard(t.trim())};r.onerror=e=>{if(/not-allowed|service-not-allowed|audio-capture/.test(e.error)){X.sr=null;if(!rec){X.msg=NOMIC;spPaint()}}};r.onend=()=>{if(X.sr===r&&X.on)try{r.start()}catch(e){X.sr=null}};r.start()}catch(e){X.sr=null}}
+ else{const K=window.SpeechRecognition||window.webkitSpeechRecognition;if(K&&!(rec&&TOUCH())){try{const r=X.sr=new K();r.lang='en-US';r.continuous=!TOUCH();r.interimResults=true;r.onresult=e=>{if(SP!==X||X.fb||X.fbw)return;let t='';for(const q of e.results)t+=q[0].transcript.trim()+' ';X.seg=t.trim();spHeard((X.base+' '+X.seg).trim())};r.onerror=e=>{if(/not-allowed|service-not-allowed|audio-capture/.test(e.error)){X.sr=null;if(!rec){X.msg=NOMIC;spPaint()}}};r.onend=()=>{if(X.sr===r&&X.on)try{X.base=(X.base+' '+X.seg).trim();X.seg='';r.start()}catch(e){X.sr=null}};r.start()}catch(e){X.sr=null}}
   if(!rec&&!X.sr){X.msg=NOMIC;spPaint()}}}
 function spChips(){return SP.ws.map((d,i)=>{const o=SP.all||SP.open.has(i),u=SP.used.has(key(d)),l=lvl(d);return`<div class="spc${o?' op':''}${u?' us':''}" style="--c:${l?LV[l][1]:'var(--blue)'}"><button class="spf" data-spf="${i}" aria-expanded="${o}">${o?`<b class="en">${esc(d.w)}</b>${d.i?`<span class="ipa">/${esc(d.i)}/</span>`:''}`:''}<span>${esc(short(d))}</span></button><span class="spx">${o?spk(d.w):''}<button class="spu" data-spu="${i}" aria-pressed="${u}" title="Tích khi bạn đã dùng cụm này trong câu nói">${u?'✓ Đã dùng':'Đã dùng?'}</button></span></div>`}).join('')}
 function spPaint(){const a=$('#spchips'),b=$('#sptalk');if(!SP||!a||!b)return;a.innerHTML=spChips();const n=SP.ws.filter(d=>SP.used.has(key(d))).length;
  b.innerHTML=`<div class="sprow"><button class="mic-big${SP.on?' on':''}" data-spm="1" aria-label="${SP.on?'Dừng':'Bắt đầu nói'}">${MIC}</button><div><b id="sptime">${spFmt(SP.sec)}</b><span class="kbd">${SP.on?'Đang nghe… bấm micro lần nữa để dừng':SP.sec?'Bấm micro để nói lại':'Bấm micro rồi trả lời bằng tiếng Anh'} · nên nói ${SPT[SP.r.kind]?SPT[SP.r.kind][2]:'30 giây'}</span></div></div>
- ${SP.url?`<audio controls src="${SP.url}" aria-label="Nghe lại bài nói của bạn"></audio>`:''}${SP.txt?`<p class="sptxt en">${esc(SP.txt)}</p>`:''}${SP.msg?`<p class="kbd">${esc(SP.msg)}</p>`:''}
+ ${SP.url?`<audio controls src="${SP.url}" aria-label="Nghe lại bài nói của bạn"></audio>`:''}${SP.on?(SP.txt?`<p class="sptxt en">${esc(SP.txt)}</p>`:''):`<div class="spown"><label for="sptx"><b>Câu trả lời của bạn</b> <span class="kbd">${SP.txt?'(máy nghe nhầm chỗ nào thì sửa lại chỗ đó)':'(nói bằng micro, hoặc gõ vào đây)'}</span></label><textarea id="sptx" lang="en" rows="${SP.txt?5:2}" maxlength="4000" spellcheck="false" placeholder="Your answer…">${esc(SP.txt)}</textarea><div class="opts"><button class="btn pri" data-fb="run"${SP.fbw?' disabled':''}>Chữa lỗi và nâng cấp câu trả lời</button></div></div>${fbHtml()}`}${SP.msg?`<p class="kbd">${esc(SP.msg)}</p>`:''}
  ${SP.sec&&!SP.on&&SP.ws.length?`<p class="spn">Bạn đã dùng <b>${n}/${SP.ws.length}</b> cụm. ${n>=3?'Tốt lắm!':'Thử nói lại và dùng ít nhất 3 cụm nhé.'}</p>`:''}`}
 function spHl(a,lid){let o='',p=0;for(const[x,y,w]of a.hs||[]){const d=spW(lid,w);o+=esc(a.en.slice(p,x));const t=a.en.slice(x,y);if(d){const l=lvl(d);o+=`<button class="hw" data-hw="${esc(key(d))}" style="--c:${l?LV[l][1]:'var(--blue)'}">${esc(t)}</button>`}else o+=esc(t);p=y}return o+esc(a.en.slice(p))}
+/* ---------- chữa câu nói: trên Claude thì chữa đầy đủ, ngoài ra kiểm tra nhanh bằng các lỗi hay gặp ---------- */
+const FBB='like|want|need|go|make|work|live|love|play|study|teach|help|know|think|come|get|take|use|feel|look|enjoy|prefer',FBS={go:'goes',study:'studies',teach:'teaches'},
+ FBP={went:'go',saw:'see',bought:'buy',ate:'eat',came:'come',took:'take',got:'get',had:'have',made:'make',knew:'know',thought:'think',felt:'feel',gave:'give',found:'find',learned:'learn',studied:'study',wanted:'want',liked:'like'},
+ FBJ={interesting:'interested',boring:'bored',exciting:'excited',tiring:'tired',relaxing:'relaxed',confusing:'confused',disappointing:'disappointed'},
+ FBE={better:'better',easier:'easier',cheaper:'cheaper',bigger:'bigger',faster:'faster',happier:'happier',healthier:'healthier',older:'older',younger:'younger',higher:'higher'};
+const FBR=[
+ [/\b(my|our|his|her) (brother|sister|father|mother|friend|teacher|boss|husband|wife|son|daughter) (he|she) (?=[a-z])/gi,'$1 $2 ','Chủ ngữ bị lặp: bỏ he / she.'],
+ [/\b(my|our|his|her) (brother|sister|father|mother|best friend|friend|teacher|boss|husband|wife|son|daughter) (like|want|need|go|work|live|love|play|study|teach|help|know|think|enjoy|prefer)\b/gi,(m,a,b,c)=>a+' '+b+' '+(FBS[c.toLowerCase()]||c+'s'),'Chủ ngữ số ít ở thì hiện tại: động từ thêm -s.'],
+ [/\ban? (advice|information|homework|equipment|furniture|knowledge|luggage)\b(?! \w+(?:er|ing)\b)/gi,'some $1','Danh từ không đếm được, không dùng a / an.'],
+ [/\b(I|we|they|you) very (like|love|enjoy|want)\b/gi,'$1 really $2','“very” không đứng trước động từ; dùng “really”.'],
+ [/\b(I am|I'm|we are|we're|they are|they're) (dis)?agree\b/gi,(m,a,b)=>a.split(/ |'/)[0]+' '+(b||'')+'agree','“agree” là động từ, không dùng “be” phía trước.'],
+ [/\b(people|children|they|we|you) (is|was|has)\b/gi,(m,a,b)=>a+' '+{is:'are',was:'were',has:'have'}[b.toLowerCase()],'Chủ ngữ số nhiều đi với are / were / have.'],
+ [/\b(everyone|everybody|someone|somebody|nobody|no one) (are|have|were)\b/gi,(m,a,b)=>a+' '+{are:'is',have:'has',were:'was'}[b.toLowerCase()],'everyone, someone, nobody… đi với động từ số ít.'],
+ [/\b(he|she|it) (don't|do not)\b/gi,"$1 doesn't",'he / she / it đi với “doesn\'t”.'],
+ [new RegExp("(\\w+'?\\w* )?\\b(he|she) ("+FBB+")\\b",'gi'),(m,p,a,b)=>/^(did|didn't|does|doesn't|do|can|could|will|would|should|may|might|must|let|that|if|when|wish)\b/i.test(p||'')?null:(p||'')+a+' '+(FBS[b.toLowerCase()]||b+'s'),'he / she ở thì hiện tại: động từ thêm -s.'],
+ [new RegExp("\\b(didn't|did not) ("+Object.keys(FBP).join('|')+")\\b",'gi'),(m,a,b)=>a+' '+FBP[b.toLowerCase()],'Sau “didn\'t” là động từ nguyên mẫu.'],
+ [/\b(yesterday|last (?:week|month|year|night|weekend|summer)),? (I|we|he|she|they) (go|see|buy|eat|come|take|get|have|make|meet|visit)\b/gi,(m,a,b,c)=>a+' '+b+' '+{go:'went',see:'saw',buy:'bought',eat:'ate',come:'came',take:'took',get:'got',have:'had',make:'made',meet:'met',visit:'visited'}[c.toLowerCase()],'Có mốc quá khứ thì dùng thì quá khứ đơn.'],
+ [/\b(can|could|must|should|will|would|may|might) to (?=[a-z])/gi,'$1 ','Sau can, must, should… là động từ nguyên mẫu không “to”.'],
+ [/\bdiscuss(ed|es|ing)? about\b/gi,'discuss$1','“discuss” không đi với “about”.'],
+ [/\bmention(ed|s|ing)? about\b/gi,'mention$1','“mention” không đi với “about”.'],
+ [/\blisten(ed|s|ing)? (music|songs|podcasts|the radio|the teacher|english)\b/gi,'listen$1 to $2','listen TO something.'],
+ [/\b(go|goes|went|going|come|came) to (home|abroad|downtown)\b/gi,'$1 $2','home / abroad không cần “to”.'],
+ [/\bin the weekends?\b/gi,'at the weekend','Nói “at the weekend” hoặc “on the weekend”.'],
+ [/\bin nowadays\b/gi,'nowadays','“nowadays” không cần giới từ.'],
+ [new RegExp('\\bmore ('+Object.keys(FBE).join('|')+')\\b','gi'),'$1','Đã có dạng so sánh hơn thì bỏ “more”.'],
+ [/\b(informations|homeworks|advices|equipments|furnitures|knowledges|luggages|traffics|researches)\b/gi,m=>m.replace(/researches$/i,'research').replace(/s$/i,''),'Đây là danh từ không đếm được, không thêm -s.'],
+ [/\bmany (information|homework|advice|equipment|furniture|knowledge|luggage|traffic|money|time)\b/gi,'a lot of $1','Danh từ không đếm được: dùng “a lot of” hoặc “much”.'],
+ [/\b(am|is|are|was|were|I'm|feel|feels|felt) (interesting|boring|exciting|tiring|relaxing|confusing|disappointing) (in|with|about|when|because)\b/gi,(m,a,b,c)=>a+' '+FBJ[b.toLowerCase()]+' '+c,'Nói cảm xúc của người: dùng tính từ đuôi -ed.'],
+ [/\b(I|we|they|he|she) (feel|feels|felt) (boring|exciting|tiring|relaxing|disappointing)\b/gi,(m,a,b,c)=>a+' '+b+' '+FBJ[c.toLowerCase()],'Nói cảm xúc của người: dùng tính từ đuôi -ed.'],
+ [/\bdepend(s|ed|ing)? (of|in|from)\b/gi,'depend$1 on','depend ON something.'],
+ [/\b(good|bad) in (?=\w+ing\b|english|maths?|cooking|sports?)/gi,'$1 at ','good / bad AT something.'],
+ [/\bmarried with\b/gi,'married to','married TO someone.'],
+ [/\bexplain(ed|s)? (me|him|her|us|them)\b/gi,'explain$1 to $2','explain something TO someone.'],
+ [/\b(suggest|recommend)(ed|s)? (me|him|her|us|them) to (?=[a-z])/gi,'$1$2 that $3 ',null],
+ [/\b(enjoy|avoid|finish|practice|practise)(s|ed|es|d)? to ([a-z]+)\b/gi,(m,a,b,c)=>a+(b||'')+' '+fbIng(c),'enjoy, avoid, finish, practice + V-ing.'],
+ [/\blook(ing|ed|s)? forward to (see|meet|visit|hear|go|travel|work|learn)\b/gi,(m,a,b)=>'look'+(a||'')+' forward to '+fbIng(b),'look forward to + V-ing.'],
+ [/\b(make|made|making|makes) (my |the |your |their )?homework\b/gi,(m,a,b)=>({make:'do',made:'did',making:'doing',makes:'does'})[a.toLowerCase()]+' '+(b||'')+'homework','do homework, không phải make.'],
+ [/\b(do|did|doing) (a |many |some )?(mistakes?)\b/gi,(m,a,b,c)=>({do:'make',did:'made',doing:'making'})[a.toLowerCase()]+' '+(b||'')+c,'make a mistake, không phải do.'],
+ [/\b(said|say) (me|him|her|us|them)\b/gi,(m,a,b)=>(/said/i.test(a)?'told ':'tell ')+b,'tell someone; say something.'],
+ [/\bin my opinion,? I think\b/gi,'in my opinion,','“In my opinion” và “I think” cùng nghĩa, chỉ dùng một.'],
+ [/\b(although|though|even though)\b([^.?!]{4,90}?),? but\b/gi,'$1$2,','Đã có “although” thì không dùng “but”.'],
+ [/(^|[.?!] )because\b([^.?!]{4,90}?),? so (?=(?:I|we|they|he|she|it|people)\b)/gi,'$1because$2, ','Đã có “because” thì không dùng “so”.'],
+ [/\bone of the (reason|thing|way|problem|place|hobby|person)\b/gi,(m,a)=>'one of the '+({hobby:'hobbies',person:'people'}[a.toLowerCase()]||a+'s'),'one of the + danh từ số nhiều.'],
+ [/\ba (apple|egg|interesting|important|amazing|exciting|easy|old|orange|idea|example|exam|office|artist|actor|english|event|island|umbrella|hour)\b/gi,'an $1','Dùng “an” trước âm nguyên âm.'],
+ [/\ban (university|uniform|useful|european|unique)\b/gi,'a $1','Dùng “a” vì từ bắt đầu bằng âm /j/.'],
+ [/\b(\w+) \1\b/gi,(m,a)=>/^(that|had|very|really|so|no|bye)$/i.test(a)?null:a,'Từ bị lặp.']
+];
+const FBU=[[/\bvery good\b/gi,'excellent'],[/\bvery bad\b/gi,'terrible'],[/\bvery big\b/gi,'enormous'],[/\bvery small\b/gi,'tiny'],[/\bvery happy\b/gi,'delighted'],[/\bvery tired\b/gi,'exhausted'],[/\bvery important\b/gi,'essential'],[/\bvery interesting\b/gi,'fascinating'],[/\bvery beautiful\b/gi,'stunning'],[/\bvery difficult\b/gi,'challenging'],[/\bvery hungry\b/gi,'starving'],[/\bvery cold\b/gi,'freezing'],[/\bvery crowded\b/gi,'packed'],[/\bvery delicious\b/gi,'absolutely delicious'],[/\bI think\b/gi,"I'd say"],[/\ba lot of people\b/gi,'plenty of people'],[/\bI like\b/gi,"I'm really into"],[/\bthings like\b/gi,'activities such as']];
+const fbIng=v=>/^(get|swim|run|shop|travel)$/i.test(v)?(/travel/i.test(v)?v:v+v.slice(-1))+'ing':/[^e]e$/i.test(v)?v.slice(0,-1)+'ing':v+'ing';
+const fbCap=t=>t.replace(/\bi\b(?=$|[\s',.!?])/g,'I').replace(/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\s+([,.?!])/g,'$1').replace(/,\s*,/g,',').trim();
+function fbLocal(t,r){let s=t.replace(/’/g,"'").replace(/\b(did|does|do|is|was|are|were|could|would|should)nt\b/gi,"$1n't").replace(/\s+/g,' ').trim();const er=[];
+ for(const[x,y,why]of FBR)s=s.replace(x,(...a)=>{const m=a[0],g=a.slice(1,-2);const o=typeof y==='function'?y(m,...g):y.replace(/\$(\d)/g,(_,n)=>g[n-1]||'');if(o==null||o===m)return m;er.push({sai:m.trim(),dung:o.trim(),vi:why||'suggest / recommend that someone do something.'});return o});
+ const fix=fbCap(s+(/[.?!]$/.test(s)?'':'.'));let up=fix;const ph=[];
+ for(const[x,y]of FBU)up=up.replace(x,m=>{if(ph.length>4||ph.some(p=>p.en===y))return m;ph.push({en:y,vi:'thay cho “'+m+'”'});return y});
+ up=up.replace(/\ba (enormous|excellent|essential)\b/gi,'an $1');
+ const n=s.split(' ').length,k=SPT[r.kind]||SPT['Part 1'],lo=Math.round(k[0]*1.8),tip=[];
+ if(n<lo)tip.push(`Câu trả lời có ${n} từ, hơi ngắn cho ${r.kind} (nên từ ${lo} từ trở lên). Hãy thêm một lý do và một ví dụ.`);
+ if(!/\b(because|since|as|so|that's why|due to)\b/i.test(s))tip.push('Chưa có lý do: thêm một câu với “because…” hoặc “That\'s why…”.');
+ if(!/\b(for example|for instance|such as|like when|last (week|month|year)|once)\b/i.test(s))tip.push('Chưa có ví dụ: thêm “For instance, …” và kể một chuyện cụ thể của bạn.');
+ const un=SP.ws.filter(d=>!SP.used.has(key(d))).slice(0,3).map(d=>d.w);if(un.length)tip.push('Cụm của bài bạn chưa dùng: '+un.join('; ')+'.');
+ return{loc:1,errors:er,fixed:fix,better:up!==fix?up:'',better_vi:'',phrases:ph,tips:tip}}
+const fbAsk=(t,r,l)=>`You are a kind, precise IELTS Speaking examiner helping a Vietnamese learner (around band 5-6, aiming for 7+).
+Question (${r.kind}): "${r.title}"
+Learner's spoken answer, from speech recognition (may contain mis-heard words and no punctuation): "${t.slice(0,3500)}"
+Useful phrases from the lesson: ${SP.ws.map(d=>d.w).slice(0,10).join('; ')||'none'}
+Rules: keep the learner's own ideas and facts; do not report punctuation or capitalization as errors; if a word looks mis-heard, say so in "vi". Never use the abbreviations sth/sb, always something/someone. Explanations in simple Vietnamese.
+Reply with ONLY one JSON object:
+{"errors":[{"sai":"exact wrong words","dung":"corrected words","vi":"short reason in Vietnamese"}],"fixed":"the learner's answer with only the mistakes corrected","better":"an upgraded answer, natural spoken English, band 7-8, same ideas, suitable length for ${r.kind} (${(SPT[r.kind]||SPT['Part 1'])[2]}), using 2-3 lesson phrases if they fit naturally","better_vi":"natural Vietnamese translation of better","phrases":[{"en":"good phrase used in better","vi":"Vietnamese meaning"}],"tips":["1-3 short Vietnamese tips on ideas, linking, vocabulary or grammar"]}`;
+async function fbRun(){const X=SP;if(!X||X.fbw)return;if(X.on)spStop();const t=(X.txt||'').trim();if(t.split(/\s+/).length<3){note('Hãy nói hoặc gõ ít nhất một câu tiếng Anh trước nhé.');$('#sptx')&&$('#sptx').focus();return}
+ X.used.clear();for(const d of X.ws){try{if(rx(d.w).test(t))X.used.add(key(d))}catch(e){}}
+ if(!X.sec)X.sec=0;X.fb=null;X.fbm='';
+ if(SAMPLE){X.fbw=true;spPaint();try{const o=await SAMPLE.json(fbAsk(t,X.r),{modelTier:'default'});if(!o||typeof o!=='object'||!o.better)throw{code:'invalid_json'};
+   const S=(v,n)=>typeof v==='string'?v.slice(0,n||600):'',L=(v,f)=>(Array.isArray(v)?v:[]).slice(0,14).map(f).filter(Boolean);
+   X.fb={errors:L(o.errors,e=>e&&S(e.sai)&&{sai:S(e.sai),dung:S(e.dung),vi:S(e.vi)}),fixed:S(o.fixed,4000),better:S(o.better,4000),better_vi:S(o.better_vi,4000),phrases:L(o.phrases,e=>e&&S(e.en)&&{en:S(e.en),vi:S(e.vi)}),tips:L(o.tips,e=>S(e))}}
+  catch(e){const c=e&&e.code;X.fb=fbLocal(t,X.r);X.fbm=c==='rate_limited'?'Claude đang bận, đợi một chút rồi bấm lại. Dưới đây là phần kiểm tra nhanh.':c==='not_granted'?'Bạn chưa cho phép trang dùng Claude. Tải lại trang và chọn Cho phép để được chữa đầy đủ. Dưới đây là phần kiểm tra nhanh.':'Chưa nhận được bài chữa từ Claude, bấm lại để thử. Dưới đây là phần kiểm tra nhanh.'}
+  X.fbw=false}
+ else X.fb=fbLocal(t,X.r);
+ if(SP!==X)return;spPaint();const f=$('#spfb');f&&f.scrollIntoView({block:'nearest',behavior:'smooth'})}
+function fbHtml(){const f=SP.fb;if(SP.fbw)return'<p class="kbd" role="status">Claude đang đọc câu trả lời của bạn, thường mất 5–15 giây…</p>';if(!f)return'';
+ return`<div id="spfb" class="spfb">${SP.fbm?`<p class="kbd">${esc(SP.fbm)}</p>`:''}
+ <h4>${f.errors.length?`Lỗi cần sửa (${f.errors.length})`:f.loc?'Không thấy lỗi nào trong các lỗi hay gặp':'Không có lỗi ngữ pháp đáng kể'}</h4>
+ ${f.errors.length?`<ul class="fbe">${f.errors.map(e=>`<li><span class="en"><del>${esc(e.sai)}</del> → <ins>${esc(e.dung)}</ins></span>${e.vi?`<small>${esc(e.vi)}</small>`:''}</li>`).join('')}</ul>`:''}
+ ${f.fixed&&(f.errors.length||!f.better)?`<h4>Câu của bạn sau khi sửa</h4><p class="ren en">${esc(f.fixed)} ${spk(f.fixed)}</p>`:''}
+ ${f.better?`<h4>Bản nâng cấp</h4><p class="ren en">${spHl({en:f.better,hs:ownSpans(f.better,F.lesson)},F.lesson)} ${spk(f.better)}</p>${A.rdVi!==false&&f.better_vi?`<p class="rvi">${esc(f.better_vi)}</p>`:''}`:''}
+ ${f.phrases.length?`<h4>Từ và cụm hay hơn</h4><ul class="fbp">${f.phrases.map(p=>`<li><b class="en">${esc(p.en)}</b> ${esc(p.vi)}</li>`).join('')}</ul>`:''}
+ ${f.tips.length?`<h4>Gợi ý để câu trả lời tốt hơn</h4><ul class="fbp">${f.tips.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
+ <div class="opts"><button class="btn" data-fb="save">Lưu ${f.better?'bản nâng cấp':'câu đã sửa'} làm câu mẫu của tôi</button><button class="btn" data-fb="again">🎤 Nói lại câu này</button></div>
+ ${f.loc?`<p class="kbd">Đây là phần kiểm tra nhanh, chỉ bắt được các lỗi hay gặp. Muốn được chữa kỹ từng câu và viết lại ở band 7–8: ${SAMPLE?'bấm nút chữa lần nữa':'mở trang này bằng link Claude của bạn, hoặc sao chép yêu cầu dưới đây rồi dán vào Claude'}.</p>${SAMPLE?'':'<button class="btn sm" data-fb="copy">Sao chép yêu cầu chữa bài</button>'}`:''}</div>`}
+document.addEventListener('input',e=>{if(SP&&e.target.id==='sptx')SP.txt=e.target.value});
+document.addEventListener('click',async e=>{const t=e.target.closest('[data-fb]');if(!t||!SP||mode!=='reading')return;const a=t.dataset.fb,f=SP.fb;
+ if(a==='run')return fbRun();
+ if(a==='again'){SP.fb=null;return spStart()}
+ if(a==='copy'){const q=fbAsk(SP.txt,SP.r).split('Reply with ONLY')[0]+'Trả lời bằng tiếng Việt, gồm: 1) các lỗi và cách sửa, 2) câu của tôi sau khi sửa, 3) bản nâng cấp band 7-8 kèm bản dịch, 4) gợi ý cải thiện.';try{await navigator.clipboard.writeText(q);note('Đã sao chép. Mở Claude và dán vào nhé.')}catch(x){note('Trình duyệt không cho sao chép ở đây.')}return}
+ if(a==='save'&&f){const lid=F.lesson,k=ownKey(SP.r.title),old=OWN[lid]&&OWN[lid][k],en=f.better||f.fixed;(OWN[lid]||(OWN[lid]={}))[k]={...(old||{}),en,vi:f.better?f.better_vi:'',t:Date.now()};ownLocal();ownPush(lid);SP.show=true;spWords(lid);rdRender();
+  noteUndo('Đã lưu làm câu mẫu của bạn.',()=>{OWN[lid][k]=old?{...old,t:Date.now()}:{en:'',vi:'',t:Date.now()};ownLocal();ownPush(lid);if(SP&&mode==='reading'){spWords(F.lesson);rdRender()}})}});
 /* câu mẫu của riêng người học: chỉ lưu trong dữ liệu cá nhân, không nằm trong file của trang */
 const OKEY='vocab-own-v1',OMAX=8000;let OWN={};try{OWN=JSON.parse(localStorage.getItem(OKEY))||{}}catch(e){}
 const ownKey=t=>String(t).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().slice(0,120);
@@ -1681,7 +1777,7 @@ document.addEventListener('keydown',e=>{if(EDW||/INPUT|SELECT|TEXTAREA/.test(e.t
 if(canSpeak)try{speechSynthesis.getVoices();speechSynthesis.addEventListener('voiceschanged',()=>{if(document.activeElement?.id!=='avoice')filters()})}catch(e){}
 
 /* ---------- loading ---------- */
-const BUILD='b20261212-2100';
+const BUILD='b20261212-2230';
 async function verCheck(){try{const t=await(await fetch('index.html?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const BUILD='([^']+)'/);if(m&&m[1]!==BUILD&&!$('#newver')){/* đang ở trang chủ thì tự tải bản mới, mỗi bản chỉ thử một lần */if(mode==='bai-hoc'&&!UP&&!EDW&&performance.now()<15000){let go1=false;try{if(sessionStorage.getItem('vocab-rl')!==m[1]){sessionStorage.setItem('vocab-rl',m[1]);go1=true}}catch(e){}if(go1){saveLocal();location.reload();return}}const b=document.createElement('div');b.id='newver';b.setAttribute('role','status');b.innerHTML='<span>Đã có phiên bản mới của trang. Tải lại để dùng bản mới và lưu tiến độ chính xác.</span><button class="btn pri" id="newverbtn">Tải lại ngay</button>';document.body.prepend(b);$('#newverbtn').onclick=()=>{saveLocal();location.reload()}}}catch(e){}}
 setTimeout(verCheck,1500);setInterval(verCheck,600000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
 const BORD={};
