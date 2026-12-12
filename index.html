@@ -161,7 +161,7 @@ button{cursor:pointer}
 .imls{display:grid;gap:10px;margin:12px 0}.imr.off{opacity:.55}.imt{display:flex;gap:10px;align-items:flex-start;font-size:17px;cursor:pointer}.imt input{width:20px;height:20px;flex:none;margin-top:3px}.imto{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:8px 0 4px;font-size:14px;color:var(--mut)}.imto select{max-width:100%;min-width:0;flex:1 1 260px}.imr details p{white-space:pre-line;margin:8px 0 0}.imr summary{cursor:pointer;margin:0}
 .spown{display:flex;flex-direction:column;gap:8px;margin-top:14px}.spown textarea{font:inherit;font-size:16px;line-height:1.5;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;box-sizing:border-box;resize:vertical}.spown .kbd{margin:0}.spans .ren,.spans .rvi{white-space:pre-line}[data-own=edit]{margin:0 8px 12px 0}
 .spst h3{display:flex;align-items:center;gap:9px;margin:0 0 4px}.spst h3 i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:14px}.spst{margin-bottom:12px}.spst>.kbd{margin:0 0 10px}
-.spfb{margin-top:14px;border-top:1px solid var(--line,#d9dbe6);padding-top:4px}.spfb h4{margin:14px 0 4px;font-size:15.5px}.spfb ul{margin:0;padding-left:20px;line-height:1.6}.spfb .fbe{list-style:none;padding:0;display:grid;gap:8px}.fbe li{border-left:4px solid var(--no,#d33);padding:2px 0 2px 11px}.fbe small{display:block;color:var(--mut);font-size:14px}.fbe del{color:var(--no,#c22)}.fbe ins{color:var(--ok);font-weight:700;text-decoration:none}.spfb .ren{margin:0;line-height:1.75}.spfb .opts{margin-top:14px}
+.fsn{display:block;font-size:12px;color:var(--mut);font-weight:400}.spfb{margin-top:14px;border-top:1px solid var(--line,#d9dbe6);padding-top:4px}.spfb h4{margin:14px 0 4px;font-size:15.5px}.spfb ul{margin:0;padding-left:20px;line-height:1.6}.spfb .fbe{list-style:none;padding:0;display:grid;gap:8px}.fbe li{border-left:4px solid var(--no,#d33);padding:2px 0 2px 11px}.fbe small{display:block;color:var(--mut);font-size:14px}.fbe del{color:var(--no,#c22)}.fbe ins{color:var(--ok);font-weight:700;text-decoration:none}.spfb .ren{margin:0;line-height:1.75}.spfb .opts{margin-top:14px}
 .spchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-bottom:12px}.spc{display:flex;flex-direction:column;justify-content:space-between;border:1.5px solid var(--line,#d9dbe6);border-left:5px solid var(--c);border-radius:12px;background:var(--card);padding:9px 11px;gap:6px}.spc.us{border-color:var(--ok)}
 .spf{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.35}.spf:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}.spf b{font-size:16px}.spf .ipa{font-size:13px}.spx{display:flex;align-items:center;justify-content:flex-end;gap:8px;min-height:26px}.spu{border:0;background:none;color:var(--mut);font:inherit;font-size:13px;cursor:pointer;padding:3px 4px}.spc.us .spu{color:var(--ok);font-weight:700}
 .sprow{display:flex;align-items:center;gap:14px}.sprow>button{flex:none}.sprow>div{display:flex;flex-direction:column}.sprow b{font-size:24px;font-variant-numeric:tabular-nums}.sprow .kbd{margin:0}#sptalk audio{width:100%;max-width:460px;margin-top:12px}.sptxt{background:rgba(120,130,170,.1);border-radius:10px;padding:10px 12px;margin:12px 0 0}.spn{margin:10px 0 0}.spans+.spans{border-top:1px solid var(--line,#d9dbe6);margin-top:12px;padding-top:12px}.spans .ren{line-height:1.75}.spcue{margin:6px 0 0;padding-left:20px;line-height:1.6}
@@ -440,7 +440,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:13px;color:
 </form></div>
 <div id="wpop" role="dialog" aria-label="Thông tin từ vựng"></div>
 <button id="revfab" data-review="1" hidden></button>
-<footer><div class="wrap" id="foot"><b>Phiên bản 12/12 · 23:00</b> · Tiến độ học được lưu theo tài khoản Claude của bạn khi trang có kết nối lưu trữ; nếu không, chỉ lưu trên trình duyệt này.</div></footer>
+<footer><div class="wrap" id="foot"><b>Phiên bản 12/12 · 23:30</b> · Tiến độ học được lưu theo tài khoản Claude của bạn khi trang có kết nối lưu trữ; nếu không, chỉ lưu trên trình duyệt này.</div></footer>
 
 <script>
 {
@@ -461,7 +461,7 @@ try{const s=JSON.parse(localStorage.getItem(LKEY))||{};P=s.P||{};DAYS=s.D||{};CK
 const dirty=new Set();let flushT=null,metaDirty=false;
 /* gộp tiến độ từ nơi khác (tab khác, thiết bị khác) thay vì ghi đè */
 /* bài đã gộp: mã bài cũ -> bài mới, để tiến độ cũ không mất */
-const LALIAS={'qz17-s05':'qz17-s01','qz17-s03':'qz17-s02','qz17-s09':'qz17-s10','qz17-s11':'qz17-s10','qz17-s16':'qz17-s15','qz17-s12':'qz17-s13'};
+const LALIAS={'qz07-s01':'qz04-s01','qz17-s05':'qz17-s01','qz17-s03':'qz17-s02','qz17-s09':'qz17-s10','qz17-s11':'qz17-s10','qz17-s16':'qz17-s15','qz17-s12':'qz17-s13'};
 /* sb/sth đã đổi thành someone/something, sb's thành one's: đổi theo trong khóa tiến độ cũ */
 const nW=s=>s.replace(/\b([Ss])b([’'])s\b/g,(m,c,q)=>(c==='S'?'O':'o')+'ne'+q+'s').replace(/\b([Ss])th\b/g,(m,c)=>c+'omething').replace(/\b([Ss])b\b/g,(m,c)=>c+'omeone');
 /* MV: từ đã chuyển sang bài khác (khóa cũ -> khóa mới), dựng từ trường o của mỗi từ khi nạp bài */
@@ -559,7 +559,7 @@ const covCat=b=>{const u=b.toUpperCase();let m;
  if(/SPEAKING|NGỌC BÍCH|MOCK|SIMULATION/.test(u))return{c:'SPEAKING',t:b,g:['#7a1f4b','#c4467e'],i:'🎤'};
  if(/WRITING|FIGHTER/.test(u))return{c:'WRITING',t:b,g:['#2e2a6b','#5a52b8'],i:'✍️'};
  return{c:'VOCABULARY',t:b,g:['#3d3d48','#6b6b7a'],i:'📘'}};
-const COV0={'English Collocations in Use · Intermediate':'collocations-in-use','English Idioms in Use · Intermediate':'idioms-in-use','English Idioms in Use · Advanced':'idioms-in-use-advanced','English Vocabulary in Use · Intermediate':'vocabulary-in-use','Cambridge Vocabulary for IELTS':'vocabulary-for-ielts','Cambridge Grammar for IELTS':'grammar-for-ielts','CAMBRIDGE IELTS ACADEMIC 13':'ielts-13','CAMBRIDGE IELTS ACADEMIC 14':'ielts-14','CAMBRIDGE IELTS ACADEMIC 20':'ielts-20','CAMBRIDGE IELTS ACADEMIC 21':'ielts-21','Destination B1':'destination-b1','Destination B2':'destination-b2','Destination C1 & C2':'destination-c1-c2'};
+const COV0={'English Collocations in Use · Intermediate':'collocations-in-use','English Idioms in Use · Intermediate':'idioms-in-use','English Idioms in Use · Advanced':'idioms-in-use-advanced','English Vocabulary in Use · Intermediate':'vocabulary-in-use','English Phrasal Verbs in Use · Intermediate':'phrasal-verbs-in-use','Essential Words for IELTS':'essential-words-for-ielts','Cambridge Vocabulary for IELTS':'vocabulary-for-ielts','Cambridge Grammar for IELTS':'grammar-for-ielts','CAMBRIDGE IELTS ACADEMIC 13':'ielts-13','CAMBRIDGE IELTS ACADEMIC 14':'ielts-14','CAMBRIDGE IELTS ACADEMIC 20':'ielts-20','CAMBRIDGE IELTS ACADEMIC 21':'ielts-21','Destination B1':'destination-b1','Destination B2':'destination-b2','Destination C1 & C2':'destination-c1-c2'};
 const COVA={'IELTS Speaking Part 1':['PRACTICE SPEAKING IELTS PART 1','IELTS NGỌC BÍCH'],'SPEAKING IELTS FIGHTER':['IELTS FIGHTER']};
 const covSrc=b=>COV[b]||((COVA[b]||[]).map(x=>COV[x]).find(Boolean))||(COV0[b]?'covers/'+COV0[b]+'.jpg?v=2':'');
 const covPic=b=>{if(covSrc(b))return`<div class="pic cov"><img src="${covSrc(b)}" alt="Bìa sách ${esc(b)}" loading="lazy"></div>`;const k=covCat(b);
@@ -815,7 +815,8 @@ function fcSpeak(ev){if(!A.on||C.auto||!C.items.length)return;const d=C.items[C.
 function autoStep(){if(!C||!C.auto||mode!=='the'||!C.items.length)return;const d=C.items[C.i];C.flip=false;fcRender();
  const front=C.dir==='ev'?[...wordSeq(d),{pause:1200}]:[...(A.vi?[{t:d.v,l:'vi'}]:[]),{pause:2200}];
  speak(front,()=>{if(!C.auto)return;C.flip=true;fcRender();speak([...(C.dir==='ve'?wordSeq(d):[]),{pause:300},...backSeq(d),{pause:1400}],()=>{if(!C.auto)return;C.i=(C.i+1)%C.items.length;autoStep()})})}
-function fcRender(){if(PZ)return pzRender();sesSave('the');
+const fcSeen=()=>C&&C.vis?C.items.filter(d=>C.vis.has(key(d))).length:0;
+function fcRender(){if(PZ)return pzRender();if(C&&C.items.length){if(C.i>=C.items.length)C.i=0;(C.vis||(C.vis=new Set())).add(key(C.items[C.i]))}sesSave('the');
  if(C&&C.items[C.i])covOk(C.items[C.i],'the');
  if(!C.items.length)return emptyMsg();
  if(C.i>=C.items.length)C.i=0;
@@ -828,7 +829,7 @@ function fcRender(){if(PZ)return pzRender();sesSave('the');
  <button class="btn" id="fshuf">Xáo thẻ</button>${PBTN}</div></div>
  <div class="fc"><div class="fcl"><div class="frame${C.anim?' in'+C.anim:''}" id="flip" role="button" tabindex="0" aria-label="Lật thẻ"><div class="mat">${face}<div class="tap">${C.flip?'Mặt sau · vuốt để chuyển từ':'Chạm để lật · vuốt trái: từ tiếp · vuốt phải: từ trước'}</div></div></div>
  <div class="rate"><button class="btn no" id="fno">Chưa nhớ</button><button class="btn ok" id="fyes">Nhớ</button></div>
- <div class="fnav"><button class="btn" id="fprev" aria-label="Từ trước">← Trước</button><span class="cnt"><span class="dot" style="background:${LV[lvl(d)][1]}"></span>${C.i+1}/${C.items.length}</span><button class="btn" id="fnext" aria-label="Từ tiếp">Sau →<span class="kh"> (Ctrl)</span></button></div></div>
+ <div class="fnav"><button class="btn" id="fprev" aria-label="Từ trước">← Trước</button><span class="cnt"><span class="dot" style="background:${LV[lvl(d)][1]}"></span>${C.i+1}/${C.items.length}<small class="fsn">${fcSeen()>=C.items.length?'✓ đã xem đủ':'đã xem '+fcSeen()}</small></span><button class="btn" id="fnext" aria-label="Từ tiếp">Sau →<span class="kh"> (Ctrl)</span></button></div></div>
  <div class="label"><div class="row${HW}"><h3 class="en">${esc(d.w)}</h3>${spk(d.w)}${posH(d)}${editBtn(d)}${starBtn(d)}</div>
  <div class="ipa${HW}">${d.i?'/'+esc(d.i)+'/ · ':''}${esc(LT(LBY(d.L)))} · ${esc(d.s)}</div>
  <div style="display:flex;gap:6px;flex-wrap:wrap">${lvChip(d)}${kindChip(d)}</div>
@@ -838,10 +839,10 @@ function fcRender(){if(PZ)return pzRender();sesSave('the');
  ${d.e?`<p class="${H}"><span class="lb">Ví dụ</span><span class="en">${exHtml(d)}</span>${spkS(d.e)}${d.ev?`<br><small>${esc(d.ev)}</small>`:''}</p>`:''}
  ${d.c?`<details class="${H} ctxd"><summary>Câu chứa từ này trong bài đọc</summary><p><span class="en">${ctxHtml(d)}</span>${spkS(d.c)}${d.cv?`<br><small>${esc(d.cv)}</small>`:''}</p></details>`:''}
  </div></div>
- ${C.i===C.items.length-1||C.seen>=C.items.length?ckPrompt('the'):''}
+ ${C.i===C.items.length-1||fcSeen()>=C.items.length?ckPrompt('the'):''}
  <div class="autobar"><button class="btn ${C.auto?'no':'pri'}" id="fauto">${C.auto?'■ Dừng tự chạy':'▶ Tự chạy thẻ'}</button><span>${C.auto?'Đang tự chạy: nghe từ, lật thẻ, nghe câu ví dụ rồi sang thẻ tiếp. Hãy đọc to theo.':'Tự chạy lần lượt từng thẻ và đọc từ, câu ví dụ (và nghĩa tiếng Việt nếu bật). Hợp để nghe khi đi đường hoặc làm việc nhà.'}</span></div>
  <p class="kbd">Trên điện thoại: chạm để lật, vuốt trái sang từ tiếp, vuốt phải quay lại. Bàn phím: phím cách lật thẻ · Ctrl hoặc → sang thẻ tiếp · ← quay lại · 1 chưa nhớ · 2 nhớ · Shift gắn sao · P tự chạy</p>`}
-function fcGo(k){C.seen=(C.seen||1)+(k>0?1:0);C.i=(C.i+k+C.items.length)%C.items.length;C.flip=false;C.anim=k>0?1:-1;if(C.auto){stopSpeak();return autoStep()}fcRender();fcSpeak('show')}
+function fcGo(k){C.i=(C.i+k+C.items.length)%C.items.length;C.flip=false;C.anim=k>0?1:-1;if(C.auto){stopSpeak();return autoStep()}fcRender();fcSpeak('show')}
 function fcFlip(){if(C.auto){C.auto=false;stopSpeak()}C.anim=0;C.flip=!C.flip;fcRender();fcSpeak('flip')}
 function fcAuto(){C.auto=!C.auto;if(C.auto)autoStep();else{stopSpeak();fcRender()}}
 
@@ -866,11 +867,11 @@ const swEnd=e=>{if(!SW)return;const s=SW;SW=null;if(!s.moved)return;const dx=(e.
 document.addEventListener('pointerup',swEnd);document.addEventListener('pointercancel',swEnd);
 
 /* ---------- tạm dừng và lưu bài làm dở ---------- */
-const SKEY='vocab-sess-v1';let SES={},PZ=null;try{SES=JSON.parse(localStorage.getItem(SKEY))||{}}catch(e){}for(const k in SES)if(!SES[k]||Date.now()-SES[k].t>30*DAY)delete SES[k];
+const SKEY='vocab-sess-v1';let SES={},PZ=null;try{SES=JSON.parse(localStorage.getItem(SKEY))||{}}catch(e){}for(const k in SES){const z=SES[k];if(!z||Date.now()-z.t>30*DAY){delete SES[k];continue}if(z.k==='the'&&z.d&&!z.d.vis){const n=(z.d.items||[]).length,s=Math.min(n,Math.max(z.d.seen||1,(z.d.i||0)+1));if(s>=n)delete SES[k];else z.txt=`đã xem ${s}/${n} thẻ`}}
 const SN={the:['Thẻ ghi nhớ','the'],mc:['Trắc nghiệm','trac-nghiem'],cl:['Điền từ vào câu','dien-tu'],va:['Việt → Anh','viet-anh'],rv:['Ôn tập các từ đến hạn','on-tap'],mt:['Ghép cặp','ghep-cap'],dc:['Nghe và viết','chinh-ta'],bc:['Bắn chữ','tro-choi'],zb:['Zombie tấn công','tro-choi']};
 const PBTN='<button class="btn" data-pz="pause">⏸ Tạm dừng</button>';
 const sid=k=>k==='bc'||k==='zb'?k:k+'|'+FK.map(f=>F[f]).join('|');
-const wid=d=>[d.L,d.k0||d.w];const unw=a=>a&&ofL(a[0]).find(d=>(d.k0||d.w)===a[1])||null;const unws=l=>(l||[]).map(unw).filter(Boolean);
+const wid=d=>[d.L,d.k0||d.w];const unw=a=>a&&ofL(LALIAS[a[0]]||a[0]).find(d=>(d.k0||d.w)===a[1])||null;const unws=l=>(l||[]).map(unw).filter(Boolean);
 function sesWrite(){const ks=Object.keys(SES).sort((a,b)=>SES[b].t-SES[a].t);ks.slice(12).forEach(k=>delete SES[k]);try{localStorage.setItem(SKEY,JSON.stringify(SES))}catch(e){}}
 function sesDel(id){if(id&&SES[id]){delete SES[id];sesWrite()}}
 function sesPut(id,k,txt,d){const f={tmp:F.tmp||null,prev:F.prev||null};FK.forEach(x=>f[x]=F[x]);const l=F.lesson!=='all'?LBY(F.lesson):null;
@@ -883,7 +884,7 @@ function sesSave(k,force){
   sesPut(M.sid,k,`đã ghép ${M.done.size}/${M.ps.length} cặp · ${M.err} lần sai`,{ps:M.ps.map(wid),L:M.L.map(wid),R:M.R.map(wid),done:[...M.done].map(wid),err:M.err,el:Date.now()-M.t0,round:M.round})}
  else if(k==='dc'){if(!D||!D.sid)return;if(D.i>=D.items.length)return sesDel(D.sid);if(!force&&!D.i&&D.ans===null)return;
   sesPut(D.sid,k,`từ ${D.i+1}/${D.items.length} · đúng ${D.ok}`,{items:D.items.map(wid),i:D.i,ok:D.ok,hint:D.hint,ans:D.ans,typed:D.typed,need:!!D.need})}
- else if(k==='the'){if(!C||!C.sid||!(force||C.keep))return;C.keep=true;sesPut(C.sid,k,`thẻ ${C.i+1}/${C.items.length}`,{items:C.items.map(wid),i:C.i,dir:C.dir,seen:C.seen||1})}
+ else if(k==='the'){if(!C||!C.sid||!C.items.length||!(force||C.keep))return;const n=fcSeen();C.keep=true;if(n>=C.items.length&&!force)return sesDel(C.sid);sesPut(C.sid,k,n>=C.items.length?`đã xem đủ ${n}/${n} thẻ ✓`:`đã xem ${n}/${C.items.length} thẻ`,{items:C.items.map(wid),i:C.i,dir:C.dir,vis:C.items.map(d=>C.vis&&C.vis.has(key(d))?1:0)})}
  else{if(!G||G.over)return;const c=G.cur;if(!G.i&&!(c&&c.pos)&&!force)return;if(G.i>=G.words.length||G.lives<=0)return sesDel(G.game);
   sesPut(G.game,G.game,`từ ${Math.min(G.i+1,G.words.length)}/${G.words.length} · ${G.score} điểm`,{words:G.words.map(wid),orig:G.orig.map(wid),i:G.i,lives:G.lives,score:G.score,combo:G.combo,res:G.res.map(r=>[wid(r.d),r.kind,r.err]),cur:c?{pos:c.pos,hint:c.hint,err:c.err,y:c.y,x:c.x}:null})}}
 function sesLoad(id){const z=SES[id];if(!z)return false;const x=z.d,k=z.k;
@@ -891,7 +892,7 @@ function sesLoad(id){const z=SES[id];if(!z)return false;const x=z.d,k=z.k;
   const cut=[...bad].filter(i=>i<x.i).length,lost=bad.has(x.i);Q={kind:k,qs:qs.filter(Boolean),i:x.i-cut,ok:x.ok,wrong:unws(x.wrong),ans:lost?null:x.ans,hint:x.hint||0,added:x.added,last:x.last,typed:x.typed,need:!lost&&x.need,alsoOk:x.alsoOk||false,reveal:false,sid:id};if(k==='cl')QS.cl.how=x.how;return Q.qs.length>0}
  if(k==='mt'){const ps=unws(x.ps);M={ps,L:unws(x.L),R:unws(x.R),sel:null,done:new Set(unws(x.done)),err:x.err,t0:Date.now()-x.el,round:x.round,sid:id};return ps.length>0}
  if(k==='dc'){D={items:unws(x.items),i:x.i,ok:x.ok,hint:x.hint,ans:x.ans,typed:x.typed,need:x.need,sid:id};return D.items.length>0}
- if(k==='the'){C={items:unws(x.items),i:x.i,flip:false,dir:x.dir,auto:false,seen:x.seen,keep:true,sid:id};return C.items.length>0}
+ if(k==='the'){const vis=new Set();(x.items||[]).forEach((a,i)=>{const d=unw(a);if(d&&(x.vis?x.vis[i]:i<(x.seen||1)||i===x.i))vis.add(key(d))});C={items:unws(x.items),i:x.i,flip:false,dir:x.dir,auto:false,vis,keep:true,sid:id};return C.items.length>0}
  return false}
 const sesAgo=t=>{const m=Math.round((Date.now()-t)/MIN);return m<1?'vừa xong':m<60?m+' phút trước':m<1440?Math.round(m/60)+' giờ trước':Math.round(m/1440)+' ngày trước'};
 function pzRender(){const z=SES[PZ];if(!z){PZ=null;return route(true)}clearInterval(timer);
@@ -901,7 +902,7 @@ function sesHome(){const ks=Object.keys(SES).sort((a,b)=>SES[b].t-SES[a].t);if(!
 /* vào một dạng bài: nếu có bài dở của đúng phạm vi này thì hỏi làm tiếp hay làm mới */
 function enter(k,reset,has,init,render,sayF){if(reset){PZ=null;const id=sid(k);if(SES[id]){PZ=id;Q=M=D=C=null;return pzRender()}init();render();if(sayF)sayF();return}
  if(PZ)return pzRender();if(!has())init();render()}
-function sesResume(id){const z=SES[id];if(!z)return;stopSpeak();PZ=null;if(z.f&&z.k!=='bc'&&z.k!=='zb'){Object.assign(F,z.f);if(F.lesson!=='all'&&!LBY(F.lesson)){sesDel(id);return go('bai-hoc')}saveLocal();try{filters()}catch(e){}}
+function sesResume(id){const z=SES[id];if(!z)return;stopSpeak();PZ=null;if(z.f&&z.k!=='bc'&&z.k!=='zb'){Object.assign(F,z.f);F.lesson=LALIAS[F.lesson]||F.lesson;if(F.lesson!=='all'&&!LBY(F.lesson)){sesDel(id);return go('bai-hoc')}saveLocal();try{filters()}catch(e){}}
  if(z.k==='bc'||z.k==='zb'){if(mode!=='tro-choi')route(true,'tro-choi');return gResume(z)}
  if(!sesLoad(id)){sesDel(id);note('Không mở lại được bài này vì các từ đã thay đổi. Bạn hãy làm bài mới nhé.');return go(SN[z.k][1])}
  route(false,SN[z.k][1]);window.scrollTo({top:Math.max(0,app.getBoundingClientRect().top+scrollY-12)});if(z.k==='dc')dSpeak();else if(z.k==='the')fcSpeak('show');else if(z.k!=='mt')qSpeakPrompt()}
@@ -1777,7 +1778,7 @@ document.addEventListener('keydown',e=>{if(EDW||/INPUT|SELECT|TEXTAREA/.test(e.t
 if(canSpeak)try{speechSynthesis.getVoices();speechSynthesis.addEventListener('voiceschanged',()=>{if(document.activeElement?.id!=='avoice')filters()})}catch(e){}
 
 /* ---------- loading ---------- */
-const BUILD='b20261212-2300';
+const BUILD='b20261212-2330';
 async function verCheck(){try{const t=await(await fetch('index.html?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const BUILD='([^']+)'/);if(m&&m[1]!==BUILD&&!$('#newver')){/* đang ở trang chủ thì tự tải bản mới, mỗi bản chỉ thử một lần */if(mode==='bai-hoc'&&!UP&&!EDW&&performance.now()<15000){let go1=false;try{if(sessionStorage.getItem('vocab-rl')!==m[1]){sessionStorage.setItem('vocab-rl',m[1]);go1=true}}catch(e){}if(go1){saveLocal();location.reload();return}}const b=document.createElement('div');b.id='newver';b.setAttribute('role','status');b.innerHTML='<span>Đã có phiên bản mới của trang. Tải lại để dùng bản mới và lưu tiến độ chính xác.</span><button class="btn pri" id="newverbtn">Tải lại ngay</button>';document.body.prepend(b);$('#newverbtn').onclick=()=>{saveLocal();location.reload()}}}catch(e){}}
 setTimeout(verCheck,1500);setInterval(verCheck,600000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
 const BORD={};
