@@ -905,6 +905,45 @@
 "rkl": "Luyện qua Speaking"
 },
 {
+"id": "sp1-chatting",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Chatting · Trò chuyện với bạn bè",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 14,
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-memory",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Memory and losing things · Trí nhớ và đồ thất lạc",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 18,
+"nr": 9,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-money",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Spending money · Chi tiêu",
+"book": "IELTS Speaking Part 1",
+"grp": "Bản thân, gia đình và cộng đồng",
+"n": 13,
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
 "id": "sp1-films",
 "title": "Films · Phim ảnh",
 "date": "2026-12-12",
@@ -970,6 +1009,32 @@
 "rkl": "Luyện qua Speaking"
 },
 {
+"id": "sp1-running",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Running, singing and feeling bored · Chạy bộ, ca hát và lúc buồn chán",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 18,
+"nr": 9,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-clothing",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Clothing, colors and sunglasses · Quần áo, màu sắc và kính râm",
+"book": "IELTS Speaking Part 1",
+"grp": "Sở thích và giải trí",
+"n": 22,
+"nr": 11,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
 "id": "sp1-teacoffee",
 "title": "Tea & coffee · Trà và cà phê",
 "date": "2026-12-12",
@@ -991,6 +1056,19 @@
 "n": 61,
 "pack": "packs/sp1.json",
 "nr": 3,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-cakes",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Cakes and sweet things · Bánh và đồ ngọt",
+"book": "IELTS Speaking Part 1",
+"grp": "Ăn uống",
+"n": 11,
+"nr": 4,
 "reading": true,
 "rk": "Speaking",
 "rkl": "Luyện qua Speaking"
@@ -1048,6 +1126,32 @@
 "rkl": "Luyện qua Speaking"
 },
 {
+"id": "sp1-map",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Maps and travelling · Bản đồ và đi du lịch",
+"book": "IELTS Speaking Part 1",
+"grp": "Nơi chốn và đi lại",
+"n": 20,
+"nr": 9,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-crowded",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Crowded places · Nơi đông người",
+"book": "IELTS Speaking Part 1",
+"grp": "Nơi chốn và đi lại",
+"n": 10,
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
 "id": "sp1-robots",
 "title": "Robots · Người máy",
 "date": "2026-12-12",
@@ -1069,6 +1173,32 @@
 "n": 116,
 "pack": "packs/sp1.json",
 "nr": 3,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-social",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "Social media and video games · Mạng xã hội và trò chơi điện tử",
+"book": "IELTS Speaking Part 1",
+"grp": "Công nghệ và mẫu câu chung",
+"n": 15,
+"nr": 7,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sp1-news",
+"date": "2026-12-12",
+"pack": "packs/sp1b.json",
+"title": "News and advertisements · Tin tức và quảng cáo",
+"book": "IELTS Speaking Part 1",
+"grp": "Công nghệ và mẫu câu chung",
+"n": 15,
+"nr": 8,
 "reading": true,
 "rk": "Speaking",
 "rkl": "Luyện qua Speaking"
@@ -1100,6 +1230,19 @@
 "nr": 1
 },
 {
+"id": "nb2-people",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Describe a person · Người có ý tưởng, thành đạt, nói giỏi, hiếu khách",
+"book": "IELTS Speaking Part 2",
+"grp": "Người",
+"n": 29,
+"nr": 10,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
 "id": "qz13-s01",
 "title": "Describing places · Vị trí, cảnh quan, trải nghiệm",
 "date": "2026-12-11",
@@ -1124,6 +1267,19 @@
 "rk": "Speaking",
 "rkl": "Luyện qua Speaking",
 "grp": "Nơi chốn"
+},
+{
+"id": "nb2-places",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Describe a place · Công viên, thành phố, nơi thư giãn, chợ, công trình công cộng",
+"book": "IELTS Speaking Part 2",
+"grp": "Nơi chốn",
+"n": 20,
+"nr": 6,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
 },
 {
 "id": "qz13-s02",
@@ -1243,6 +1399,45 @@
 "nr": 1
 },
 {
+"id": "nb2-events1",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Work, study and goals · Bận rộn, mục tiêu, nhiệm vụ khó, lời khuyên",
+"book": "IELTS Speaking Part 2",
+"grp": "Trải nghiệm và quyết định",
+"n": 28,
+"nr": 8,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "nb2-events2",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Trips, activities and parties · Kỳ nghỉ, hoạt động ngoài trời, bữa tiệc, dùng bản đồ",
+"book": "IELTS Speaking Part 2",
+"grp": "Trải nghiệm và quyết định",
+"n": 22,
+"nr": 7,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "nb2-events3",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Waiting, noise and bad service · Chờ đợi, trễ chuyến, tiếng ồn, phàn nàn",
+"book": "IELTS Speaking Part 2",
+"grp": "Trải nghiệm và quyết định",
+"n": 20,
+"nr": 6,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
 "id": "qz05-s01",
 "title": "Describe a useful app",
 "date": "2026-12-11",
@@ -1280,6 +1475,405 @@
 "rk": "Speaking",
 "rkl": "Luyện qua Speaking",
 "nr": 1
+},
+{
+"id": "nb2-objects",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Describe an object · Ảnh, đồ nhặt được, đồ gia dụng, phim, quảng cáo, tranh",
+"book": "IELTS Speaking Part 2",
+"grp": "Đồ vật, sở thích và giả định",
+"n": 19,
+"nr": 6,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "nb2-other",
+"date": "2026-12-12",
+"pack": "packs/sp2.json",
+"title": "Rules, jobs and skills · Nội quy, đồng phục, nghề nghiệp, kỹ năng",
+"book": "IELTS Speaking Part 2",
+"grp": "Đồ vật, sở thích và giả định",
+"n": 17,
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-ideas",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Ideas, success and personality · Ý tưởng, thành công, tính cách",
+"book": "IELTS Speaking Part 3",
+"grp": "Con người và giao tiếp",
+"n": 22,
+"nr": 14,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-talk",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Languages, conversation and advice · Ngôn ngữ, trò chuyện, lời khuyên",
+"book": "IELTS Speaking Part 3",
+"grp": "Con người và giao tiếp",
+"n": 22,
+"nr": 17,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-people",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Hospitality, sport, teamwork and food · Tiếp khách, thể thao, làm việc nhóm, ẩm thực",
+"book": "IELTS Speaking Part 3",
+"grp": "Con người và giao tiếp",
+"n": 19,
+"nr": 19,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-time",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Routine, skills, work and AI · Thói quen, kỹ năng, công việc, trí tuệ nhân tạo",
+"book": "IELTS Speaking Part 3",
+"grp": "Công việc, học tập và mục tiêu",
+"n": 20,
+"nr": 30,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-shopping",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Shopping, service and punctuality · Mua sắm, dịch vụ, đúng giờ",
+"book": "IELTS Speaking Part 3",
+"grp": "Đời sống hiện đại",
+"n": 18,
+"nr": 19,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-arts",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Photos, films, art and advertising · Ảnh, phim, nghệ thuật, quảng cáo",
+"book": "IELTS Speaking Part 3",
+"grp": "Đời sống hiện đại",
+"n": 19,
+"nr": 21,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-society",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Technology, parties, history and rules · Công nghệ, tiệc tùng, lịch sử, nội quy",
+"book": "IELTS Speaking Part 3",
+"grp": "Đời sống hiện đại",
+"n": 19,
+"nr": 27,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-places",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Cities, history and relaxation · Thành phố, di tích, thư giãn",
+"book": "IELTS Speaking Part 3",
+"grp": "Nơi chốn và đi lại",
+"n": 21,
+"nr": 21,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "p3-travel",
+"date": "2026-12-12",
+"pack": "packs/sp3.json",
+"title": "Holidays, maps, traffic and adventure · Ngày nghỉ, bản đồ, giao thông, mạo hiểm",
+"book": "IELTS Speaking Part 3",
+"grp": "Nơi chốn và đi lại",
+"n": 19,
+"nr": 22,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s09",
+"title": "Food and daily routine · Món ăn và sinh hoạt hằng ngày",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 29,
+"pack": "packs/qz19.json",
+"grp": "Part 1 · Chủ đề thường gặp",
+"nr": 7,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s08",
+"title": "Leisure activities · Chụp ảnh, đọc sách, phim, thể thao, âm nhạc",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 89,
+"pack": "packs/qz19.json",
+"grp": "Part 1 · Chủ đề thường gặp",
+"nr": 9,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s07",
+"title": "Work and study · Trường học, ngành học, nghề nghiệp, quản lý thời gian",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 100,
+"pack": "packs/qz19.json",
+"grp": "Part 1 · Chủ đề thường gặp",
+"nr": 9,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s06",
+"title": "Health and places · Sức khỏe, thể thao, nhà ở, quê hương, chợ, công viên",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 132,
+"pack": "packs/qz19.json",
+"grp": "Part 1 · Chủ đề thường gặp",
+"nr": 10,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-people",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "People and emotions · Tóc, tên, tài năng, hoài bão, tập trung, vui buồn",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 1 · Chủ đề thường gặp",
+"n": 50,
+"nr": 12,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-tech",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Technology, media and transportation · Công nghệ, truyền thông, giao thông",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 1 · Chủ đề thường gặp",
+"n": 48,
+"nr": 12,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-common",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Weather, animals, fashion and everyday objects · Thời tiết, động vật, thời trang, đồ vật",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 1 · Chủ đề thường gặp",
+"n": 72,
+"nr": 11,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-uncommon",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Study, relationships and special events · Địa lý, vũ trụ, bạn bè, lễ hội",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 1 · Chủ đề thường gặp",
+"n": 50,
+"nr": 11,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s04",
+"title": "Things · Đồ vật, công nghệ, sách, phim",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 92,
+"pack": "packs/qz19.json",
+"grp": "Part 2 · Miêu tả",
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-things2",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Things (2): technology, toys, books and films · Đồ công nghệ, đồ chơi, sách và phim",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 2 · Miêu tả",
+"n": 35,
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s03",
+"title": "Places · Nơi đáng sống, chỗ học, công viên, nước muốn đến",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 114,
+"pack": "packs/qz19.json",
+"grp": "Part 2 · Miêu tả",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-places2",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Places (2): historic sites, markets, restaurants and buildings · Di tích, chợ, nhà hàng, tòa nhà",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 2 · Miêu tả",
+"n": 35,
+"nr": 6,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-people2",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "People: family, famous people and fashion · Người thân, người nổi tiếng, phong cách",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 2 · Miêu tả",
+"n": 34,
+"nr": 6,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s05",
+"title": "Past events and activities · Trải nghiệm đã qua",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 104,
+"pack": "packs/qz19.json",
+"grp": "Part 2 · Miêu tả",
+"nr": 4,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-events2",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Past events (2): festivals, gifts, complaints and getting lost · Lễ hội, quà, phàn nàn, lạc đường",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 2 · Miêu tả",
+"n": 38,
+"nr": 8,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-activities",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Free time, keeping fit and future trips · Giải trí, giữ dáng, chuyến đi tương lai",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 2 · Miêu tả",
+"n": 35,
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-p3memory",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Getting lost, memory and games · Lạc đường, trí nhớ, trò chơi",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 3 · Thảo luận",
+"n": 40,
+"nr": 12,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-p3env",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Sports, outdoor activities and the environment · Thể thao, ngoài trời, môi trường",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Part 3 · Thảo luận",
+"n": 41,
+"nr": 12,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "sf-strategy",
+"date": "2026-12-12",
+"pack": "packs/sf.json",
+"title": "Wh-, EPACT, ISO, AREC, ARRR and discourse markers · Kéo dài và nối ý câu trả lời",
+"book": "SPEAKING IELTS FIGHTER",
+"grp": "Kỹ thuật trả lời",
+"n": 40,
+"nr": 5,
+"reading": true,
+"rk": "Speaking",
+"rkl": "Luyện qua Speaking"
+},
+{
+"id": "qz19-s02",
+"title": "Từ vựng Band 9.0 · Diễn đạt tự nhiên",
+"date": "2026-12-11",
+"book": "SPEAKING IELTS FIGHTER",
+"n": 50,
+"pack": "packs/qz19.json",
+"grp": "Kỹ thuật trả lời"
 },
 {
 "id": "qz12-s01",
@@ -3458,6 +4052,546 @@
 "grp": "Units 61–70"
 },
 {
+"id": "ida-u01",
+"title": "Unit 01 · What are idioms?",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u02",
+"title": "Unit 02 · When and how are idioms used?",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u03",
+"title": "Unit 03 · Using reference resources",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u04",
+"title": "Unit 04 · Common metaphors in idioms",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u05",
+"title": "Unit 05 · Using idioms accurately",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u06",
+"title": "Unit 06 · Playing with idioms",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u07",
+"title": "Unit 07 · Idioms from other varieties of English",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u08",
+"title": "Unit 08 · Modern idioms",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u09",
+"title": "Unit 09 · Similes",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u10",
+"title": "Unit 10 · Binomials",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 1–10"
+},
+{
+"id": "ida-u11",
+"title": "Unit 11 · Proverbs",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u12",
+"title": "Unit 12 · Clichés and fixed statements",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u13",
+"title": "Unit 13 · Other languages",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u14",
+"title": "Unit 14 · Sailing",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u15",
+"title": "Unit 15 · War and conflict",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u16",
+"title": "Unit 16 · Transport",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u17",
+"title": "Unit 17 · Animals",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u18",
+"title": "Unit 18 · Parts of the body",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u19",
+"title": "Unit 19 · Games and sport",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u20",
+"title": "Unit 20 · Ancient myths and history",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 11–20"
+},
+{
+"id": "ida-u21",
+"title": "Unit 21 · Shakespeare",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u22",
+"title": "Unit 22 · Literature",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u23",
+"title": "Unit 23 · Learning",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u24",
+"title": "Unit 24 · Science and technology",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u25",
+"title": "Unit 25 · Films, plays and books",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u26",
+"title": "Unit 26 · Relationships – friends and family",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u27",
+"title": "Unit 27 · People – character and behaviour",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u28",
+"title": "Unit 28 · Crime and punishment",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u29",
+"title": "Unit 29 · Work",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u30",
+"title": "Unit 30 · Business news",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 21–30"
+},
+{
+"id": "ida-u31",
+"title": "Unit 31 · Business meetings",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u32",
+"title": "Unit 32 · Money",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u33",
+"title": "Unit 33 · Society",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u34",
+"title": "Unit 34 · Daily life",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u35",
+"title": "Unit 35 · Positive feelings",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u36",
+"title": "Unit 36 · Negative feelings",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u37",
+"title": "Unit 37 · Problems",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u38",
+"title": "Unit 38 · Arguing",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u39",
+"title": "Unit 39 · Journalism",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u40",
+"title": "Unit 40 · Advertising",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 31–40"
+},
+{
+"id": "ida-u41",
+"title": "Unit 41 · Formal writing",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u42",
+"title": "Unit 42 · Advising and warning",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u43",
+"title": "Unit 43 · Telling stories",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u44",
+"title": "Unit 44 · Responding to what people say",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u45",
+"title": "Unit 45 · Agreeing and disagreeing",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u46",
+"title": "Unit 46 · Expressing success and failure",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u47",
+"title": "Unit 47 · Emphasising",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u48",
+"title": "Unit 48 · Play and game",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u49",
+"title": "Unit 49 · Half",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u50",
+"title": "Unit 50 · Two",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 41–50"
+},
+{
+"id": "ida-u51",
+"title": "Unit 51 · All",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u52",
+"title": "Unit 52 · No",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u53",
+"title": "Unit 53 · Hand",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u54",
+"title": "Unit 54 · Heart",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u55",
+"title": "Unit 55 · Life and live",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u56",
+"title": "Unit 56 · Dead and death",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u57",
+"title": "Unit 57 · Mind",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u58",
+"title": "Unit 58 · Hard",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u59",
+"title": "Unit 59 · Fall",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
+"id": "ida-u60",
+"title": "Unit 60 · Own",
+"date": "2026-12-12",
+"book": "English Idioms in Use · Advanced",
+"n": 8,
+"pack": "packs/ida.json",
+"grp": "Units 51–60"
+},
+{
 "id": "col-u01",
 "title": "Unit 01 · What is a collocation?",
 "date": "2026-12-11",
@@ -4487,6 +5621,15 @@
 "pack": "packs/qz17.json"
 },
 {
+"id": "qz19-s01",
+"title": "University or work after high school · Học đại học hay đi làm sau cấp ba",
+"date": "2026-12-11",
+"book": "IELTS Writing Task 2",
+"n": 1,
+"pack": "packs/qz19.json",
+"grp": "Giáo dục"
+},
+{
 "id": "w2-recruitment",
 "title": "Recruitment: innovation vs. teamwork",
 "date": "2026-12-09",
@@ -4639,77 +5782,5 @@
 "book": "TỪ MỚI WRITING TASK 1",
 "n": 110,
 "pack": "packs/qz15.json"
-},
-{
-"id": "qz19-s01",
-"title": "WRITING TASK 2 - HỌC ĐẠI HỌC HAY ĐI LÀM SAU TỐT NGHIỆP CẤP 3 (FIGHTER - HM)",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 1,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s02",
-"title": "TỪ VỰNG BAND 9.0 FIGHTER",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 50,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s03",
-"title": "Bài 7 PLACES (IELTS FIGHTER)",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 113,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s04",
-"title": "Bài 6: Things (physical objects & concepts)",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 90,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s05",
-"title": "Bài 5 - Part events and activities (IELTS FIGHTER)",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 98,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s06",
-"title": "Bài 4. HEALTH & PLACE -IELTS FIGHTER",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 124,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s07",
-"title": "JOB AND STUDY (BUỔI 3) - IELTS FIGHTER",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 96,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s08",
-"title": "IELTS FIGHTER - LEISURE ACTIVITIES (BUỔI 2)",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 78,
-"pack": "packs/qz19.json"
-},
-{
-"id": "qz19-s09",
-"title": "IELTS FIGHTER-FOOD AND DAILY ACTIVITIES (LESSON 1)",
-"date": "2026-12-11",
-"book": "IELTS FIGHTER",
-"n": 25,
-"pack": "packs/qz19.json"
 }
 ]

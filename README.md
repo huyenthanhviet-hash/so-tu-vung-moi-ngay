@@ -22,6 +22,8 @@ Các bài hiện có (ngoài 7 cuốn sách trong `packs/`, tổng cộng 333 Un
 - IELTS Academic 20, Reading Test 2: Manatees; Procrastination; Invasion of the Robot Umpires
 - IELTS Writing Task 2: Wealth, health and happiness; Teenagers and technology in learning; Recruitment: innovation vs. teamwork; Contacting intelligent life in space
 - IELTS Speaking Part 2: Describe a city you like to visit · Hanoi
+- IELTS Speaking Part 1, 2, 3 và SPEAKING IELTS FIGHTER: từ vựng theo chủ đề, câu hỏi và câu trả lời mẫu song ngữ
+- English Idioms in Use · Advanced: 60 Unit, 480 thành ngữ
 
 ## Tiến độ học không nằm trong file này
 
